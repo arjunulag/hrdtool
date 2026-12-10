@@ -1,0 +1,19 @@
+Examples: the first three tumors (PD10014a, PD11327a, PD11742a) are BRCA1/2-null; the last two (PD10010a, PD10011a) have no BRCA1/2 finding.
+
+$ score_hrd_from_genome_features('examples/five_breast_genomes.csv', data_type='wgs')
+# HRD scoring (HRDetect model, Davies et al. 2017)
+
+Step 1: read 5 samples from five_breast_genomes.csv. Data type: whole genome, 30x or more.
+Step 2: features found: del.mh.prop, e.3, SV3, SV5, hrd, e.8. Missing ones count as the training average.
+Step 3: scored with cutoff 0.7. HRD: 3, not HRD: 2, inconclusive: 0.
+Saved per-sample scores, calls and feature contributions to results/example_wgs/hrd_calls.csv.
+
+$ score_hrd_from_genome_features('examples/five_breast_exomes.csv', data_type='exome')
+# HRD scoring (HRDetect model, Davies et al. 2017)
+
+Step 1: read 5 samples from five_breast_exomes.csv. Data type: exome or gene panel.
+Step 2: features found: del.mh.prop, e.3, e.8. Missing ones count as the training average.
+Step 3: scored with cutoff 0.7. HRD: 0, not HRD: 0, inconclusive: 5.
+Inconclusive means the score is low but this data can't rule HRD out. Reasons:
+  - 5 samples: exome data: there are no rearrangement or copy-number features, and only a few dozen substitutions per tumor; missing features: SV3, SV5, hrd
+Saved per-sample scores, calls and feature contributions to results/example_exome/hrd_calls.csv.

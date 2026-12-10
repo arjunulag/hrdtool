@@ -1,0 +1,1850 @@
+dataset,Sample,label,score_one_at_a_time,tool_call
+breast_wgs,PD10010a,0.0,0.058124,not HRD
+breast_wgs,PD10011a,0.0,0.353473,not HRD
+breast_wgs,PD10014a,1.0,0.992116,HRD
+breast_wgs,PD11326a,0.0,0.999325,HRD
+breast_wgs,PD11327a,1.0,0.743665,HRD
+breast_wgs,PD11336a,0.0,0.006599,not HRD
+breast_wgs,PD11337a,0.0,0.003748,not HRD
+breast_wgs,PD11338a,0.0,0.000219,not HRD
+breast_wgs,PD11339a,0.0,0.000317,not HRD
+breast_wgs,PD11340a,0.0,0.31736,not HRD
+breast_wgs,PD11341a,0.0,0.00081,not HRD
+breast_wgs,PD11342a,0.0,0.000121,not HRD
+breast_wgs,PD11343a,0.0,0.00481,not HRD
+breast_wgs,PD11344a,0.0,0.003078,not HRD
+breast_wgs,PD11345a,0.0,0.013358,not HRD
+breast_wgs,PD11346a,0.0,0.005244,not HRD
+breast_wgs,PD11347a,0.0,0.077644,not HRD
+breast_wgs,PD11348a,0.0,0.001342,not HRD
+breast_wgs,PD11349a,0.0,0.281639,not HRD
+breast_wgs,PD11352a,0.0,0.000161,not HRD
+breast_wgs,PD11355a,0.0,0.000733,not HRD
+breast_wgs,PD11357a,0.0,0.000158,not HRD
+breast_wgs,PD11358a,0.0,4.4e-05,not HRD
+breast_wgs,PD11359a,0.0,0.000646,not HRD
+breast_wgs,PD11360a,0.0,0.001656,not HRD
+breast_wgs,PD11361a,0.0,0.000122,not HRD
+breast_wgs,PD11364a,0.0,0.002579,not HRD
+breast_wgs,PD11365a,0.0,0.000102,not HRD
+breast_wgs,PD11366a,0.0,0.000146,not HRD
+breast_wgs,PD11367a,0.0,0.020504,not HRD
+breast_wgs,PD11368a,0.0,0.012023,not HRD
+breast_wgs,PD11369a,0.0,0.002959,not HRD
+breast_wgs,PD11370a,0.0,0.000342,inconclusive
+breast_wgs,PD11372a,,0.000745,not HRD
+breast_wgs,PD11374a,0.0,0.001643,not HRD
+breast_wgs,PD11375a,0.0,0.001057,not HRD
+breast_wgs,PD11376a,0.0,0.005165,not HRD
+breast_wgs,PD11379a,0.0,0.032228,not HRD
+breast_wgs,PD11380a,0.0,0.000461,not HRD
+breast_wgs,PD11381a,0.0,0.000224,not HRD
+breast_wgs,PD11383a,0.0,0.000667,not HRD
+breast_wgs,PD11384a,0.0,0.005042,not HRD
+breast_wgs,PD11385a,0.0,0.001045,not HRD
+breast_wgs,PD11386a,0.0,0.001876,not HRD
+breast_wgs,PD11388a,0.0,0.002777,not HRD
+breast_wgs,PD11389a,0.0,6.8e-05,not HRD
+breast_wgs,PD11391a,0.0,0.00087,not HRD
+breast_wgs,PD11393a,0.0,0.00032,not HRD
+breast_wgs,PD11394a,0.0,0.00012,not HRD
+breast_wgs,PD11395a,0.0,0.000336,not HRD
+breast_wgs,PD11396a,0.0,0.022395,not HRD
+breast_wgs,PD11397a,0.0,0.002487,not HRD
+breast_wgs,PD11398a,0.0,0.001528,not HRD
+breast_wgs,PD11399a,0.0,0.00084,not HRD
+breast_wgs,PD11402a,0.0,0.000189,not HRD
+breast_wgs,PD11462a,0.0,0.009933,not HRD
+breast_wgs,PD11464a,0.0,0.000222,not HRD
+breast_wgs,PD11465a,0.0,0.00083,not HRD
+breast_wgs,PD11740a,0.0,0.000364,not HRD
+breast_wgs,PD11741a,0.0,0.000491,not HRD
+breast_wgs,PD11742a,1.0,0.99967,HRD
+breast_wgs,PD11743a,0.0,0.038707,not HRD
+breast_wgs,PD11744a,0.0,0.000199,not HRD
+breast_wgs,PD11745a,0.0,0.005241,not HRD
+breast_wgs,PD11748a,1.0,0.996082,HRD
+breast_wgs,PD11750a,1.0,0.845486,HRD
+breast_wgs,PD11751a,1.0,0.999966,HRD
+breast_wgs,PD11752a,0.0,0.001276,not HRD
+breast_wgs,PD11753a,0.0,0.012661,not HRD
+breast_wgs,PD11755a,1.0,0.86798,HRD
+breast_wgs,PD11756a,0.0,0.000221,not HRD
+breast_wgs,PD11757a,0.0,0.278745,not HRD
+breast_wgs,PD11760a,0.0,0.004137,not HRD
+breast_wgs,PD11761a,0.0,0.011768,not HRD
+breast_wgs,PD11762a,0.0,0.001221,not HRD
+breast_wgs,PD11765a,0.0,0.003182,not HRD
+breast_wgs,PD11766a,0.0,0.001853,not HRD
+breast_wgs,PD11767a,0.0,4e-05,not HRD
+breast_wgs,PD11769a,0.0,0.005313,not HRD
+breast_wgs,PD11816a,0.0,0.000531,not HRD
+breast_wgs,PD11818a,0.0,0.000206,not HRD
+breast_wgs,PD11819a,0.0,0.000666,not HRD
+breast_wgs,PD13162a,0.0,0.025247,not HRD
+breast_wgs,PD13163a,0.0,0.004467,not HRD
+breast_wgs,PD13164a,0.0,0.004153,not HRD
+breast_wgs,PD13165a,0.0,0.10634,not HRD
+breast_wgs,PD13166a,0.0,0.002264,not HRD
+breast_wgs,PD13167a,0.0,0.167605,not HRD
+breast_wgs,PD13168a,0.0,0.007274,not HRD
+breast_wgs,PD13296a,1.0,0.999988,HRD
+breast_wgs,PD13297a,1.0,0.999623,HRD
+breast_wgs,PD13298a,0.0,0.447986,not HRD
+breast_wgs,PD13299a,1.0,0.999961,HRD
+breast_wgs,PD13302a,0.0,0.001155,not HRD
+breast_wgs,PD13304a,0.0,0.000163,not HRD
+breast_wgs,PD13306a,0.0,0.000171,not HRD
+breast_wgs,PD13307a,0.0,0.000901,not HRD
+breast_wgs,PD13310a,0.0,5.9e-05,not HRD
+breast_wgs,PD13311a,1.0,0.885678,HRD
+breast_wgs,PD13312a,0.0,0.002615,not HRD
+breast_wgs,PD13416a,0.0,0.00016,not HRD
+breast_wgs,PD13418a,,0.005595,not HRD
+breast_wgs,PD13419a,0.0,0.001557,not HRD
+breast_wgs,PD13420a,0.0,5.4e-05,not HRD
+breast_wgs,PD13422a,0.0,0.001986,not HRD
+breast_wgs,PD13424a,0.0,0.001296,not HRD
+breast_wgs,PD13425a,0.0,0.809454,HRD
+breast_wgs,PD13426a,0.0,0.000148,not HRD
+breast_wgs,PD13427a,0.0,2.9e-05,not HRD
+breast_wgs,PD13428a,0.0,0.002165,not HRD
+breast_wgs,PD13602a,0.0,0.946682,HRD
+breast_wgs,PD13603a,0.0,0.007109,not HRD
+breast_wgs,PD13604a,,0.001776,not HRD
+breast_wgs,PD13605a,0.0,0.009035,not HRD
+breast_wgs,PD13606a,0.0,0.038697,not HRD
+breast_wgs,PD13607a,0.0,0.001284,not HRD
+breast_wgs,PD13608a,0.0,0.001344,not HRD
+breast_wgs,PD13609a,0.0,0.012521,not HRD
+breast_wgs,PD13618a,0.0,0.000217,not HRD
+breast_wgs,PD13619a,0.0,0.00026,not HRD
+breast_wgs,PD13620a,0.0,0.261166,not HRD
+breast_wgs,PD13622a,0.0,0.043093,not HRD
+breast_wgs,PD13623a,0.0,0.000844,not HRD
+breast_wgs,PD13625a,0.0,0.014805,not HRD
+breast_wgs,PD13626a,0.0,0.000253,not HRD
+breast_wgs,PD13627a,1.0,0.999465,HRD
+breast_wgs,PD13629a,0.0,0.001216,not HRD
+breast_wgs,PD13630a,0.0,0.00476,not HRD
+breast_wgs,PD13631a,0.0,0.000766,not HRD
+breast_wgs,PD13752a,0.0,0.033751,not HRD
+breast_wgs,PD13753a,0.0,0.000558,not HRD
+breast_wgs,PD13754a,0.0,0.00104,not HRD
+breast_wgs,PD13755a,0.0,0.000241,not HRD
+breast_wgs,PD13756a,0.0,0.000872,not HRD
+breast_wgs,PD13757a,0.0,0.000154,not HRD
+breast_wgs,PD13758a,0.0,0.00041,not HRD
+breast_wgs,PD13760a,0.0,0.005214,inconclusive
+breast_wgs,PD13761a,0.0,0.000541,not HRD
+breast_wgs,PD13762a,0.0,0.001457,not HRD
+breast_wgs,PD13763a,0.0,0.001432,not HRD
+breast_wgs,PD13764a,0.0,0.008707,not HRD
+breast_wgs,PD13765a,0.0,0.007143,not HRD
+breast_wgs,PD13766a,0.0,0.004695,not HRD
+breast_wgs,PD13767a,0.0,0.000956,not HRD
+breast_wgs,PD13768a,0.0,3.1e-05,not HRD
+breast_wgs,PD13770a,0.0,0.00013,not HRD
+breast_wgs,PD13771a,1.0,0.998085,HRD
+breast_wgs,PD14432a,0.0,0.000113,not HRD
+breast_wgs,PD14433a,0.0,0.000267,not HRD
+breast_wgs,PD14435a,0.0,0.001249,not HRD
+breast_wgs,PD14437a,0.0,0.003798,not HRD
+breast_wgs,PD14439a,0.0,6.5e-05,not HRD
+breast_wgs,PD14441a,0.0,0.000844,not HRD
+breast_wgs,PD14442a,,0.006664,not HRD
+breast_wgs,PD14450a,0.0,0.000503,not HRD
+breast_wgs,PD14453a,0.0,0.005549,not HRD
+breast_wgs,PD14454a,0.0,0.022267,not HRD
+breast_wgs,PD14456a,0.0,3.8e-05,not HRD
+breast_wgs,PD14457a,0.0,0.010084,not HRD
+breast_wgs,PD14458a,0.0,0.001255,not HRD
+breast_wgs,PD14459a,0.0,0.000357,not HRD
+breast_wgs,PD14460a,0.0,0.001861,not HRD
+breast_wgs,PD14461a,0.0,0.000677,not HRD
+breast_wgs,PD14462a,0.0,0.000469,not HRD
+breast_wgs,PD14465a,0.0,0.002161,not HRD
+breast_wgs,PD14467a,0.0,0.00369,not HRD
+breast_wgs,PD14468a,0.0,0.001913,not HRD
+breast_wgs,PD14471a,0.0,0.003672,not HRD
+breast_wgs,PD14472a,0.0,8.1e-05,not HRD
+breast_wgs,PD14473a,0.0,0.001437,not HRD
+breast_wgs,PD17973a,0.0,0.000266,not HRD
+breast_wgs,PD17981a,0.0,0.001286,not HRD
+breast_wgs,PD17991a,0.0,0.000608,not HRD
+breast_wgs,PD17994a,0.0,0.000113,not HRD
+breast_wgs,PD18017a,0.0,0.00023,not HRD
+breast_wgs,PD18020a,0.0,0.9994,HRD
+breast_wgs,PD18022a,0.0,0.000765,not HRD
+breast_wgs,PD18024a,0.0,0.999212,HRD
+breast_wgs,PD18031a,0.0,0.009319,not HRD
+breast_wgs,PD18037a,0.0,0.052389,not HRD
+breast_wgs,PD18045a,0.0,0.00798,not HRD
+breast_wgs,PD18046a,0.0,0.003951,not HRD
+breast_wgs,PD18047a,0.0,0.008297,not HRD
+breast_wgs,PD18048a,0.0,0.004532,not HRD
+breast_wgs,PD18049a,0.0,0.000982,not HRD
+breast_wgs,PD18050a,0.0,0.025213,not HRD
+breast_wgs,PD18100a,0.0,8.3e-05,not HRD
+breast_wgs,PD18101a,0.0,0.000113,not HRD
+breast_wgs,PD18116a,0.0,0.000236,not HRD
+breast_wgs,PD18149a,0.0,0.000447,not HRD
+breast_wgs,PD18188a,0.0,0.008216,not HRD
+breast_wgs,PD18189a,0.0,0.005954,not HRD
+breast_wgs,PD18247a,0.0,3.9e-05,not HRD
+breast_wgs,PD18251a,0.0,0.121425,not HRD
+breast_wgs,PD18257a,0.0,0.022571,not HRD
+breast_wgs,PD18258a,0.0,0.00074,not HRD
+breast_wgs,PD18259a,1.0,0.970214,HRD
+breast_wgs,PD18264a,0.0,0.000501,not HRD
+breast_wgs,PD18269a,0.0,0.0001,not HRD
+breast_wgs,PD18728a,0.0,0.000145,not HRD
+breast_wgs,PD18730a,0.0,0.000283,not HRD
+breast_wgs,PD18733a,0.0,0.00021,not HRD
+breast_wgs,PD18734a,0.0,0.001259,not HRD
+breast_wgs,PD18748a,0.0,0.000327,not HRD
+breast_wgs,PD18749a,0.0,7.3e-05,not HRD
+breast_wgs,PD18751a,0.0,0.00101,not HRD
+breast_wgs,PD18754a,0.0,0.008315,not HRD
+breast_wgs,PD18756a,0.0,0.001553,not HRD
+breast_wgs,PD18768a,0.0,0.001118,not HRD
+breast_wgs,PD18769a,0.0,0.000758,not HRD
+breast_wgs,PD18771a,0.0,0.000723,not HRD
+breast_wgs,PD18775a,0.0,0.001265,not HRD
+breast_wgs,PD18776a,0.0,0.001883,not HRD
+breast_wgs,PD22036a,0.0,0.000348,not HRD
+breast_wgs,PD22251a,0.0,0.002535,not HRD
+breast_wgs,PD22355a,1.0,0.999931,HRD
+breast_wgs,PD22357a,0.0,0.010721,not HRD
+breast_wgs,PD22358a,1.0,0.915681,HRD
+breast_wgs,PD22359a,0.0,0.001767,not HRD
+breast_wgs,PD22360a,0.0,0.97463,HRD
+breast_wgs,PD22361a,0.0,0.000392,not HRD
+breast_wgs,PD22362a,0.0,0.002186,not HRD
+breast_wgs,PD22363a,0.0,0.971912,HRD
+breast_wgs,PD22364a,0.0,0.003463,not HRD
+breast_wgs,PD22365a,0.0,0.006075,not HRD
+breast_wgs,PD22366a,0.0,0.999523,HRD
+breast_wgs,PD23550a,0.0,0.004735,not HRD
+breast_wgs,PD23554a,0.0,0.996301,HRD
+breast_wgs,PD23558a,1.0,0.994436,HRD
+breast_wgs,PD23559a,0.0,0.19339,not HRD
+breast_wgs,PD23560a,0.0,0.000198,not HRD
+breast_wgs,PD23561a,,6e-06,not HRD
+breast_wgs,PD23562a,1.0,0.999819,HRD
+breast_wgs,PD23563a,0.0,0.999327,HRD
+breast_wgs,PD23564a,0.0,1.5e-05,not HRD
+breast_wgs,PD23565a,,0.03502,not HRD
+breast_wgs,PD23566a,0.0,0.999871,HRD
+breast_wgs,PD23567a,0.0,0.998278,HRD
+breast_wgs,PD23569a,0.0,0.001808,not HRD
+breast_wgs,PD23570a,0.0,0.006997,not HRD
+breast_wgs,PD23574a,1.0,0.998528,HRD
+breast_wgs,PD23577a,0.0,0.99991,HRD
+breast_wgs,PD23578a,1.0,0.99402,HRD
+breast_wgs,PD23579a,0.0,1.2e-05,not HRD
+breast_wgs,PD24182a,0.0,0.999616,HRD
+breast_wgs,PD24186a,1.0,0.778753,HRD
+breast_wgs,PD24189a,,9e-06,not HRD
+breast_wgs,PD24190a,0.0,0.014177,not HRD
+breast_wgs,PD24191a,1.0,0.898674,HRD
+breast_wgs,PD24192a,0.0,0.998904,HRD
+breast_wgs,PD24193a,0.0,6e-06,not HRD
+breast_wgs,PD24194a,0.0,0.06813,not HRD
+breast_wgs,PD24195a,0.0,0.000916,not HRD
+breast_wgs,PD24196a,0.0,0.374783,not HRD
+breast_wgs,PD24197a,0.0,0.997794,HRD
+breast_wgs,PD24199a,0.0,0.009595,not HRD
+breast_wgs,PD24200a,0.0,0.027361,not HRD
+breast_wgs,PD24201a,0.0,0.996864,HRD
+breast_wgs,PD24202a,1.0,0.999698,HRD
+breast_wgs,PD24204a,0.0,6.3e-05,not HRD
+breast_wgs,PD24205a,0.0,0.996898,HRD
+breast_wgs,PD24206a,0.0,0.000699,not HRD
+breast_wgs,PD24207a,0.0,0.029609,not HRD
+breast_wgs,PD24208a,0.0,0.018552,not HRD
+breast_wgs,PD24209a,0.0,0.069489,not HRD
+breast_wgs,PD24212a,0.0,0.998617,HRD
+breast_wgs,PD24214a,0.0,0.00299,not HRD
+breast_wgs,PD24215a,0.0,0.60327,not HRD
+breast_wgs,PD24216a,0.0,0.005493,not HRD
+breast_wgs,PD24217a,0.0,0.000387,not HRD
+breast_wgs,PD24218a,0.0,0.00474,not HRD
+breast_wgs,PD24219a,0.0,0.001289,inconclusive
+breast_wgs,PD24220a,0.0,0.001247,not HRD
+breast_wgs,PD24221a,0.0,0.007771,not HRD
+breast_wgs,PD24223a,0.0,0.001296,not HRD
+breast_wgs,PD24224a,0.0,0.000651,not HRD
+breast_wgs,PD24225a,0.0,0.001285,not HRD
+breast_wgs,PD24302a,0.0,0.000158,not HRD
+breast_wgs,PD24303a,0.0,0.869249,HRD
+breast_wgs,PD24304a,0.0,0.87351,HRD
+breast_wgs,PD24306a,0.0,0.965587,HRD
+breast_wgs,PD24307a,0.0,0.000566,not HRD
+breast_wgs,PD24308a,0.0,0.290849,not HRD
+breast_wgs,PD24314a,0.0,0.004,not HRD
+breast_wgs,PD24318a,0.0,0.021462,not HRD
+breast_wgs,PD24320a,0.0,0.000212,not HRD
+breast_wgs,PD24322a,0.0,0.00092,not HRD
+breast_wgs,PD24325a,0.0,0.172234,not HRD
+breast_wgs,PD24326a,,0.000798,not HRD
+breast_wgs,PD24327a,0.0,0.001005,not HRD
+breast_wgs,PD24329a,0.0,0.000204,not HRD
+breast_wgs,PD24332a,0.0,0.002133,not HRD
+breast_wgs,PD24333a,,0.002356,not HRD
+breast_wgs,PD24335a,0.0,0.008236,not HRD
+breast_wgs,PD24336a,0.0,0.000617,not HRD
+breast_wgs,PD24337a,1.0,0.999979,HRD
+breast_wgs,PD3851a,0.0,0.000599,not HRD
+breast_wgs,PD3890a,1.0,0.997907,HRD
+breast_wgs,PD3904a,1.0,0.999802,HRD
+breast_wgs,PD3905a,1.0,0.971895,HRD
+breast_wgs,PD3945a,1.0,0.969514,HRD
+breast_wgs,PD3989a,0.0,0.001012,not HRD
+breast_wgs,PD4005a,1.0,0.999714,HRD
+breast_wgs,PD4006a,1.0,0.999158,HRD
+breast_wgs,PD4069a,0.0,0.00155,not HRD
+breast_wgs,PD4072a,0.0,1.9e-05,not HRD
+breast_wgs,PD4076a,0.0,0.000964,not HRD
+breast_wgs,PD4085a,0.0,0.000181,not HRD
+breast_wgs,PD4086a,0.0,0.380854,not HRD
+breast_wgs,PD4088a,0.0,0.131264,not HRD
+breast_wgs,PD4103a,0.0,0.010251,not HRD
+breast_wgs,PD4107a,1.0,0.986631,HRD
+breast_wgs,PD4109a,0.0,0.079511,not HRD
+breast_wgs,PD4115a,1.0,0.99898,HRD
+breast_wgs,PD4116a,1.0,0.998443,HRD
+breast_wgs,PD4192a,0.0,0.708261,HRD
+breast_wgs,PD4194a,0.0,0.000198,not HRD
+breast_wgs,PD4198a,0.0,0.001949,not HRD
+breast_wgs,PD4199a,0.0,0.000742,not HRD
+breast_wgs,PD4225a,0.0,0.001136,not HRD
+breast_wgs,PD4248a,0.0,0.007031,not HRD
+breast_wgs,PD4252a,0.0,0.009878,not HRD
+breast_wgs,PD4255a,0.0,0.015621,not HRD
+breast_wgs,PD4261a,0.0,0.00461,not HRD
+breast_wgs,PD4264a,0.0,0.002163,not HRD
+breast_wgs,PD4266a,0.0,0.002677,not HRD
+breast_wgs,PD4267a,0.0,2.7e-05,not HRD
+breast_wgs,PD4315a,0.0,0.003531,not HRD
+breast_wgs,PD4604a,1.0,0.985162,HRD
+breast_wgs,PD4605a,0.0,0.001245,not HRD
+breast_wgs,PD4606a,0.0,0.010946,not HRD
+breast_wgs,PD4607a,0.0,8.1e-05,not HRD
+breast_wgs,PD4613a,0.0,4.9e-05,not HRD
+breast_wgs,PD4826a,0.0,0.010861,not HRD
+breast_wgs,PD4833a,0.0,0.999993,HRD
+breast_wgs,PD4836a,0.0,0.501121,not HRD
+breast_wgs,PD4841a,0.0,0.554829,not HRD
+breast_wgs,PD4844a,0.0,0.999685,HRD
+breast_wgs,PD4845a,0.0,0.331577,not HRD
+breast_wgs,PD4847a,0.0,0.000811,not HRD
+breast_wgs,PD4872a,1.0,0.717498,HRD
+breast_wgs,PD4874a,1.0,0.88915,HRD
+breast_wgs,PD4875a,,0.944441,HRD
+breast_wgs,PD4876a,1.0,0.99616,HRD
+breast_wgs,PD4951a,1.0,0.945874,HRD
+breast_wgs,PD4952a,1.0,0.999644,HRD
+breast_wgs,PD4953a,1.0,0.971054,HRD
+breast_wgs,PD4954a,1.0,0.998552,HRD
+breast_wgs,PD4955a,1.0,0.999327,HRD
+breast_wgs,PD4956a,1.0,0.999974,HRD
+breast_wgs,PD4957a,1.0,0.888737,HRD
+breast_wgs,PD4958a,1.0,0.990825,HRD
+breast_wgs,PD4959a,1.0,0.993665,HRD
+breast_wgs,PD4962a,0.0,0.057678,not HRD
+breast_wgs,PD4965a,0.0,0.000691,not HRD
+breast_wgs,PD4967a,0.0,0.000428,not HRD
+breast_wgs,PD4968a,0.0,0.010293,not HRD
+breast_wgs,PD4969a,0.0,0.000314,not HRD
+breast_wgs,PD4970a,0.0,8e-05,not HRD
+breast_wgs,PD4971a,0.0,0.01149,not HRD
+breast_wgs,PD4972a,0.0,0.000248,not HRD
+breast_wgs,PD4975a,0.0,0.988885,HRD
+breast_wgs,PD4976a,0.0,0.000275,not HRD
+breast_wgs,PD4977a,0.0,0.000484,not HRD
+breast_wgs,PD4978a,0.0,0.002622,not HRD
+breast_wgs,PD4980a,0.0,0.036475,not HRD
+breast_wgs,PD4981a,0.0,5.7e-05,not HRD
+breast_wgs,PD4982a,0.0,0.001077,not HRD
+breast_wgs,PD4983a,0.0,0.000399,not HRD
+breast_wgs,PD4985a,0.0,0.000246,not HRD
+breast_wgs,PD4986a,0.0,0.050288,not HRD
+breast_wgs,PD5925a,0.0,0.981973,HRD
+breast_wgs,PD5928a,0.0,0.998515,HRD
+breast_wgs,PD5930a,1.0,0.996481,HRD
+breast_wgs,PD5932a,0.0,0.999898,HRD
+breast_wgs,PD5934a,0.0,0.999805,HRD
+breast_wgs,PD5935a,1.0,0.999461,HRD
+breast_wgs,PD5936a,0.0,0.013633,not HRD
+breast_wgs,PD5937a,0.0,1.2e-05,not HRD
+breast_wgs,PD5942a,0.0,0.155133,not HRD
+breast_wgs,PD5944a,0.0,0.009071,not HRD
+breast_wgs,PD5945a,1.0,0.999989,HRD
+breast_wgs,PD5946a,0.0,0.005061,not HRD
+breast_wgs,PD5947a,0.0,0.003912,not HRD
+breast_wgs,PD5948a,1.0,0.99995,HRD
+breast_wgs,PD5950a,0.0,0.007548,not HRD
+breast_wgs,PD5951a,0.0,0.006365,not HRD
+breast_wgs,PD5953a,0.0,0.014699,not HRD
+breast_wgs,PD5956a,0.0,0.636351,not HRD
+breast_wgs,PD5959a,0.0,0.0026,not HRD
+breast_wgs,PD5960a,1.0,0.904824,HRD
+breast_wgs,PD5961a,0.0,0.000923,not HRD
+breast_wgs,PD5964a,0.0,0.000266,not HRD
+breast_wgs,PD6016a2,0.0,6.1e-05,not HRD
+breast_wgs,PD6041a,0.0,0.000471,not HRD
+breast_wgs,PD6042a,1.0,0.077313,not HRD
+breast_wgs,PD6043a,0.0,0.99981,HRD
+breast_wgs,PD6044a,0.0,0.013043,not HRD
+breast_wgs,PD6045a,0.0,0.021286,not HRD
+breast_wgs,PD6046a,0.0,0.015948,not HRD
+breast_wgs,PD6047a,0.0,0.098855,not HRD
+breast_wgs,PD6048a,0.0,0.028396,not HRD
+breast_wgs,PD6404a,0.0,0.488409,not HRD
+breast_wgs,PD6405a,0.0,0.002617,not HRD
+breast_wgs,PD6406a,1.0,0.989107,HRD
+breast_wgs,PD6409a,1.0,0.96094,HRD
+breast_wgs,PD6410a,0.0,0.993503,HRD
+breast_wgs,PD6411a,1.0,0.948595,HRD
+breast_wgs,PD6412a,0.0,0.000503,not HRD
+breast_wgs,PD6413a,1.0,0.999512,HRD
+breast_wgs,PD6414a,,0.003151,not HRD
+breast_wgs,PD6415a,1.0,0.99985,HRD
+breast_wgs,PD6416a,,0.083704,not HRD
+breast_wgs,PD6417a,0.0,0.000998,not HRD
+breast_wgs,PD6418a,0.0,0.001483,not HRD
+breast_wgs,PD6422a,0.0,0.017905,not HRD
+breast_wgs,PD6466b,0.0,0.002112,not HRD
+breast_wgs,PD6684a,1.0,0.999775,HRD
+breast_wgs,PD6711a2,0.0,0.009854,not HRD
+breast_wgs,PD6719a,0.0,0.08032,not HRD
+breast_wgs,PD6720a,0.0,0.000519,not HRD
+breast_wgs,PD6721a,0.0,0.003632,not HRD
+breast_wgs,PD6722a,0.0,0.998504,HRD
+breast_wgs,PD6727b,0.0,0.041079,not HRD
+breast_wgs,PD6728b,0.0,0.351673,not HRD
+breast_wgs,PD6729a2,0.0,0.332455,not HRD
+breast_wgs,PD6730b,0.0,0.736747,HRD
+breast_wgs,PD6731a2,1.0,0.808542,HRD
+breast_wgs,PD6732b,0.0,0.107537,not HRD
+breast_wgs,PD6733b,0.0,0.003147,not HRD
+breast_wgs,PD7066a,0.0,0.09468,not HRD
+breast_wgs,PD7067a,,0.000473,not HRD
+breast_wgs,PD7069a,0.0,0.00337,not HRD
+breast_wgs,PD7199a,0.0,0.000386,not HRD
+breast_wgs,PD7201a,0.0,9.5e-05,not HRD
+breast_wgs,PD7202a,0.0,0.00208,not HRD
+breast_wgs,PD7203a,0.0,0.003405,not HRD
+breast_wgs,PD7204a,0.0,0.000223,not HRD
+breast_wgs,PD7205a,0.0,0.002802,not HRD
+breast_wgs,PD7206a,0.0,0.000364,not HRD
+breast_wgs,PD7207a,0.0,0.000249,not HRD
+breast_wgs,PD7209a,0.0,5.5e-05,not HRD
+breast_wgs,PD7210a,0.0,0.000407,not HRD
+breast_wgs,PD7211a,1.0,0.999927,HRD
+breast_wgs,PD7214a,0.0,0.000382,not HRD
+breast_wgs,PD7215a,1.0,0.968219,HRD
+breast_wgs,PD7217a,1.0,0.972293,HRD
+breast_wgs,PD7218a,0.0,0.001979,not HRD
+breast_wgs,PD7219a,0.0,0.004066,not HRD
+breast_wgs,PD7220a,0.0,0.012907,not HRD
+breast_wgs,PD7221a,0.0,0.00123,not HRD
+breast_wgs,PD7238a,0.0,0.002284,not HRD
+breast_wgs,PD7240a,0.0,0.13734,not HRD
+breast_wgs,PD7243a,0.0,0.005015,not HRD
+breast_wgs,PD7248a,0.0,0.999823,HRD
+breast_wgs,PD7249a,0.0,0.014648,inconclusive
+breast_wgs,PD7250a,1.0,0.999949,HRD
+breast_wgs,PD7304a,0.0,0.000212,not HRD
+breast_wgs,PD7305a,0.0,0.00895,not HRD
+breast_wgs,PD7306a,0.0,0.014518,not HRD
+breast_wgs,PD7307a,0.0,0.017572,not HRD
+breast_wgs,PD7316a,0.0,0.99515,HRD
+breast_wgs,PD7321a,0.0,0.999986,HRD
+breast_wgs,PD7322a,0.0,0.00039,not HRD
+breast_wgs,PD7341a,,0.001397,not HRD
+breast_wgs,PD7344a,0.0,0.001232,not HRD
+breast_wgs,PD7426a,0.0,0.999938,HRD
+breast_wgs,PD7428a,0.0,0.996078,HRD
+breast_wgs,PD8609a,0.0,0.010301,not HRD
+breast_wgs,PD8610a,1.0,0.989535,HRD
+breast_wgs,PD8611a,1.0,0.999906,HRD
+breast_wgs,PD8612a,0.0,0.000138,not HRD
+breast_wgs,PD8614a,0.0,0.000588,not HRD
+breast_wgs,PD8615a,0.0,0.000224,not HRD
+breast_wgs,PD8617a,0.0,0.00025,not HRD
+breast_wgs,PD8618a,0.0,0.004842,not HRD
+breast_wgs,PD8619a,0.0,0.003548,not HRD
+breast_wgs,PD8620a,0.0,0.000371,not HRD
+breast_wgs,PD8621a,1.0,0.999799,HRD
+breast_wgs,PD8622a,0.0,0.00195,not HRD
+breast_wgs,PD8623a,0.0,0.003955,not HRD
+breast_wgs,PD8652a2,1.0,0.998313,HRD
+breast_wgs,PD8660a2,0.0,0.951098,HRD
+breast_wgs,PD8828a,0.0,0.000138,not HRD
+breast_wgs,PD8830a,0.0,0.358975,not HRD
+breast_wgs,PD8832a,1.0,0.997508,HRD
+breast_wgs,PD8964a,0.0,0.999399,HRD
+breast_wgs,PD8965a,0.0,0.066756,not HRD
+breast_wgs,PD8969a,1.0,0.996693,HRD
+breast_wgs,PD8973a,0.0,0.001048,not HRD
+breast_wgs,PD8977a,0.0,0.000455,not HRD
+breast_wgs,PD8978a,1.0,0.985622,HRD
+breast_wgs,PD8979a,0.0,0.006227,not HRD
+breast_wgs,PD8980a,1.0,0.999235,HRD
+breast_wgs,PD8981a,0.0,0.026748,not HRD
+breast_wgs,PD8982a,0.0,0.901301,HRD
+breast_wgs,PD8984a,1.0,0.998358,HRD
+breast_wgs,PD8995a,0.0,0.000661,not HRD
+breast_wgs,PD8996a,0.0,0.001523,not HRD
+breast_wgs,PD8997a,0.0,0.008949,not HRD
+breast_wgs,PD8998a,0.0,0.020361,not HRD
+breast_wgs,PD8999a,0.0,0.010894,not HRD
+breast_wgs,PD9000a,1.0,0.998718,HRD
+breast_wgs,PD9001a,0.0,0.000222,not HRD
+breast_wgs,PD9002a,0.0,0.000545,not HRD
+breast_wgs,PD9004a,1.0,0.998376,HRD
+breast_wgs,PD9009a,0.0,0.001034,not HRD
+breast_wgs,PD9063a,0.0,8.4e-05,not HRD
+breast_wgs,PD9064a,0.0,0.99997,HRD
+breast_wgs,PD9065a,0.0,0.001087,not HRD
+breast_wgs,PD9067a,0.0,0.00117,not HRD
+breast_wgs,PD9193a,0.0,0.018699,not HRD
+breast_wgs,PD9464a,0.0,0.017852,not HRD
+breast_wgs,PD9467a,0.0,0.000127,not HRD
+breast_wgs,PD9539a,0.0,0.002594,not HRD
+breast_wgs,PD9541a,0.0,0.001161,not HRD
+breast_wgs,PD9544a,0.0,0.000641,not HRD
+breast_wgs,PD9567a,0.0,0.000766,not HRD
+breast_wgs,PD9568a,0.0,0.996416,HRD
+breast_wgs,PD9569a,0.0,0.019685,not HRD
+breast_wgs,PD9570a,0.0,7.1e-05,not HRD
+breast_wgs,PD9571a,0.0,0.665332,not HRD
+breast_wgs,PD9572a,0.0,0.00023,not HRD
+breast_wgs,PD9573a,0.0,0.003692,not HRD
+breast_wgs,PD9574a,0.0,0.000842,not HRD
+breast_wgs,PD9575a,0.0,0.388984,not HRD
+breast_wgs,PD9576a,0.0,0.999711,HRD
+breast_wgs,PD9577a,0.0,0.002703,not HRD
+breast_wgs,PD9578a,0.0,1.6e-05,not HRD
+breast_wgs,PD9579a,0.0,0.008517,not HRD
+breast_wgs,PD9581a,0.0,9.3e-05,not HRD
+breast_wgs,PD9582a,0.0,0.048026,not HRD
+breast_wgs,PD9584a,0.0,0.000624,not HRD
+breast_wgs,PD9585a,1.0,0.999977,HRD
+breast_wgs,PD9589a,0.0,0.001925,not HRD
+breast_wgs,PD9591a,0.0,0.000764,not HRD
+breast_wgs,PD9592a,1.0,0.999714,HRD
+breast_wgs,PD9593a,0.0,0.002159,not HRD
+breast_wgs,PD9595a,0.0,0.999543,HRD
+breast_wgs,PD9597a,0.0,0.000483,not HRD
+breast_wgs,PD9599a,0.0,0.009518,not HRD
+breast_wgs,PD9600a,0.0,0.000625,not HRD
+breast_wgs,PD9604a,0.0,5.6e-05,not HRD
+breast_wgs,PD9605a,0.0,0.020285,not HRD
+breast_wgs,PD9606a,0.0,0.000155,not HRD
+breast_wgs,PD9694a,0.0,0.005528,not HRD
+breast_wgs,PD9696a,0.0,0.992818,HRD
+breast_wgs,PD9702a,1.0,0.984623,HRD
+breast_wgs,PD9752a,0.0,0.03479,not HRD
+breast_wgs,PD9754a,0.0,0.002943,not HRD
+breast_wgs,PD9755a,0.0,0.002039,not HRD
+breast_wgs,PD9756a,0.0,0.001458,not HRD
+breast_wgs,PD9759a,0.0,0.001908,not HRD
+breast_wgs,PD9760a,0.0,0.008453,not HRD
+breast_wgs,PD9761a,0.0,0.000129,not HRD
+breast_wgs,PD9842a,0.0,0.000109,not HRD
+breast_wgs,PD9843a,0.0,0.000413,not HRD
+breast_wgs,PD9844a,0.0,2.8e-05,not HRD
+breast_wgs,PD9845a,0.0,0.00043,not HRD
+breast_wgs,PD9847a,0.0,0.001981,not HRD
+breast_10x,PD4875a,,0.938712,HRD
+breast_10x,PD13418a,,0.112309,inconclusive
+breast_10x,PD6416a,,0.01067,inconclusive
+breast_10x,PD14442a,,0.003504,inconclusive
+breast_10x,PD24333a,,0.011234,inconclusive
+breast_10x,PD23561a,,0.000141,inconclusive
+breast_10x,PD23565a,,0.038395,inconclusive
+breast_10x,PD13604a,,0.001183,inconclusive
+breast_10x,PD24189a,,3e-06,inconclusive
+breast_10x,PD24326a,,0.011196,inconclusive
+breast_10x,PD7067a,,0.095901,inconclusive
+breast_10x,PD11372a,,0.003614,inconclusive
+breast_10x,PD7341a,,0.016371,inconclusive
+breast_10x,PD6414a,,6.8e-05,inconclusive
+breast_10x,PD5948a,1.0,0.999953,HRD
+breast_10x,PD13296a,1.0,0.999957,HRD
+breast_10x,PD22355a,1.0,0.999958,HRD
+breast_10x,PD9702a,1.0,0.991022,HRD
+breast_10x,PD24337a,1.0,0.999781,HRD
+breast_10x,PD24202a,1.0,0.970005,HRD
+breast_10x,PD5945a,1.0,0.999994,HRD
+breast_10x,PD6413a,1.0,0.931887,HRD
+breast_10x,PD5935a,1.0,0.998964,HRD
+breast_10x,PD13297a,1.0,0.99978,HRD
+breast_10x,PD23578a,1.0,0.994617,HRD
+breast_10x,PD23574a,1.0,0.99969,HRD
+breast_10x,PD13299a,1.0,0.999875,HRD
+breast_10x,PD10014a,1.0,0.999035,HRD
+breast_10x,PD8980a,1.0,0.997932,HRD
+breast_10x,PD23562a,1.0,0.999638,HRD
+breast_10x,PD4107a,1.0,0.995019,HRD
+breast_10x,PD5930a,1.0,0.992014,HRD
+breast_10x,PD8832a,1.0,0.997306,HRD
+breast_10x,PD9004a,1.0,0.99732,HRD
+breast_10x,PD13627a,1.0,0.998864,HRD
+breast_10x,PD13771a,1.0,0.998992,HRD
+breast_10x,PD11327a,1.0,0.391935,inconclusive
+breast_10x,PD3905a,1.0,0.989572,HRD
+breast_10x,PD6731a2,1.0,0.669367,inconclusive
+breast_10x,PD4604a,1.0,0.996673,HRD
+breast_10x,PD24186a,1.0,0.788777,HRD
+breast_10x,PD23558a,1.0,0.998127,HRD
+breast_10x,PD4959a,1.0,0.998045,HRD
+breast_10x,PD24191a,1.0,0.974357,HRD
+breast_10x,PD8610a,1.0,0.903669,HRD
+breast_10x,PD22358a,1.0,0.991262,HRD
+breast_10x,PD18259a,1.0,0.95755,HRD
+breast_10x,PD4006a,1.0,0.998989,HRD
+breast_10x,PD6406a,1.0,0.846236,HRD
+breast_10x,PD4005a,1.0,0.975722,HRD
+breast_10x,PD3890a,1.0,0.999196,HRD
+breast_10x,PD8621a,1.0,0.998813,HRD
+breast_10x,PD4956a,1.0,0.999585,HRD
+breast_10x,PD4953a,1.0,0.963904,HRD
+breast_10x,PD4952a,1.0,0.999658,HRD
+breast_10x,PD4955a,1.0,0.998749,HRD
+breast_10x,PD3904a,1.0,0.999305,HRD
+breast_10x,PD4874a,1.0,0.91857,HRD
+breast_10x,PD4954a,1.0,0.997217,HRD
+breast_10x,PD3945a,1.0,0.99851,HRD
+breast_10x,PD4876a,1.0,0.957975,HRD
+breast_10x,PD4116a,1.0,0.998597,HRD
+breast_10x,PD8969a,1.0,0.996035,HRD
+breast_10x,PD4872a,1.0,0.151325,inconclusive
+breast_10x,PD4115a,1.0,0.999351,HRD
+breast_10x,PD4958a,1.0,0.908975,HRD
+breast_10x,PD4957a,1.0,0.481421,inconclusive
+breast_10x,PD4951a,1.0,0.52413,inconclusive
+breast_10x,PD7217a,1.0,0.978793,HRD
+breast_10x,PD9592a,1.0,0.999527,HRD
+breast_10x,PD7211a,1.0,0.999769,HRD
+breast_10x,PD8611a,1.0,0.999838,HRD
+breast_10x,PD11751a,1.0,0.999979,HRD
+breast_10x,PD11748a,1.0,0.982538,HRD
+breast_10x,PD8652a2,1.0,0.999392,HRD
+breast_10x,PD6415a,1.0,0.992531,HRD
+breast_10x,PD7250a,1.0,0.999926,HRD
+breast_10x,PD6684a,1.0,0.999787,HRD
+breast_10x,PD11750a,1.0,0.965841,HRD
+breast_10x,PD13311a,1.0,0.407658,inconclusive
+breast_10x,PD6411a,1.0,0.984448,HRD
+breast_10x,PD11755a,1.0,0.270129,inconclusive
+breast_10x,PD6409a,1.0,0.75661,HRD
+breast_10x,PD5960a,1.0,0.773961,HRD
+breast_10x,PD9585a,1.0,0.999786,HRD
+breast_10x,PD7215a,1.0,0.747342,HRD
+breast_10x,PD11742a,1.0,0.999636,HRD
+breast_10x,PD8984a,1.0,0.998051,HRD
+breast_10x,PD9000a,1.0,0.99919,HRD
+breast_10x,PD6042a,1.0,0.161708,inconclusive
+breast_10x,PD8978a,1.0,0.992539,HRD
+breast_10x,PD5964a,0.0,0.006924,inconclusive
+breast_10x,PD7201a,0.0,0.001031,inconclusive
+breast_10x,PD8614a,0.0,0.004057,inconclusive
+breast_10x,PD6722a,0.0,0.500737,inconclusive
+breast_10x,PD14435a,0.0,0.002751,inconclusive
+breast_10x,PD9604a,0.0,0.000141,inconclusive
+breast_10x,PD6422a,0.0,0.005869,inconclusive
+breast_10x,PD7243a,0.0,0.004436,inconclusive
+breast_10x,PD11818a,0.0,0.001664,inconclusive
+breast_10x,PD18734a,0.0,0.031317,inconclusive
+breast_10x,PD9579a,0.0,0.002165,inconclusive
+breast_10x,PD9193a,0.0,0.086097,inconclusive
+breast_10x,PD7238a,0.0,0.020096,inconclusive
+breast_10x,PD9593a,0.0,0.001283,inconclusive
+breast_10x,PD18733a,0.0,0.000208,inconclusive
+breast_10x,PD6721a,0.0,0.089849,inconclusive
+breast_10x,PD18730a,0.0,0.007301,inconclusive
+breast_10x,PD9544a,0.0,0.00681,inconclusive
+breast_10x,PD4836a,0.0,0.062187,inconclusive
+breast_10x,PD4841a,0.0,0.010833,inconclusive
+breast_10x,PD18024a,0.0,0.992992,HRD
+breast_10x,PD4833a,0.0,0.999701,HRD
+breast_10x,PD5956a,0.0,0.770097,HRD
+breast_10x,PD7321a,0.0,0.999878,HRD
+breast_10x,PD5934a,0.0,0.999479,HRD
+breast_10x,PD9064a,0.0,0.999953,HRD
+breast_10x,PD7426a,0.0,0.999754,HRD
+breast_10x,PD7428a,0.0,0.998368,HRD
+breast_10x,PD7066a,0.0,0.126679,inconclusive
+breast_10x,PD9696a,0.0,0.970977,HRD
+breast_10x,PD24197a,0.0,0.999717,HRD
+breast_10x,PD9576a,0.0,0.999708,HRD
+breast_10x,PD5932a,0.0,0.999913,HRD
+breast_10x,PD11326a,0.0,0.999753,HRD
+breast_10x,PD8982a,0.0,0.690092,inconclusive
+breast_10x,PD24201a,0.0,0.847426,HRD
+breast_10x,PD18020a,0.0,0.999907,HRD
+breast_10x,PD7248a,0.0,0.999873,HRD
+breast_10x,PD23577a,0.0,0.999727,HRD
+breast_10x,PD24303a,0.0,0.884303,HRD
+breast_10x,PD23567a,0.0,0.999096,HRD
+breast_10x,PD6410a,0.0,0.996706,HRD
+breast_10x,PD23566a,0.0,0.999803,HRD
+breast_10x,PD10011a,0.0,0.17674,inconclusive
+breast_10x,PD13165a,0.0,0.051299,inconclusive
+breast_10x,PD4847a,0.0,0.003491,inconclusive
+breast_10x,PD22366a,0.0,0.99971,HRD
+breast_10x,PD9571a,0.0,0.547769,inconclusive
+breast_10x,PD23554a,0.0,0.994712,HRD
+breast_10x,PD9595a,0.0,0.999793,HRD
+breast_10x,PD8660a2,0.0,0.869971,HRD
+breast_10x,PD24182a,0.0,0.998302,HRD
+breast_10x,PD6043a,0.0,0.992711,HRD
+breast_10x,PD7316a,0.0,0.995319,HRD
+breast_10x,PD24306a,0.0,0.892877,HRD
+breast_10x,PD23563a,0.0,0.995789,HRD
+breast_10x,PD24325a,0.0,0.01301,inconclusive
+breast_10x,PD4255a,0.0,0.131294,inconclusive
+breast_10x,PD11757a,0.0,0.003127,inconclusive
+breast_10x,PD11465a,0.0,0.000978,inconclusive
+breast_10x,PD9568a,0.0,0.999533,HRD
+breast_10x,PD13425a,0.0,0.019888,inconclusive
+breast_10x,PD14453a,0.0,0.002351,inconclusive
+breast_10x,PD6728b,0.0,0.494945,inconclusive
+breast_10x,PD9575a,0.0,0.014763,inconclusive
+breast_10x,PD22360a,0.0,0.604642,inconclusive
+breast_10x,PD9464a,0.0,0.00976,inconclusive
+breast_10x,PD18048a,0.0,0.061133,inconclusive
+breast_10x,PD11379a,0.0,0.020134,inconclusive
+breast_10x,PD24304a,0.0,0.829158,HRD
+breast_10x,PD24190a,0.0,0.114443,inconclusive
+breast_10x,PD6732b,0.0,0.002771,inconclusive
+breast_10x,PD13764a,0.0,0.030992,inconclusive
+breast_10x,PD13622a,0.0,0.155787,inconclusive
+breast_10x,PD4980a,0.0,0.007107,inconclusive
+breast_10x,PD24200a,0.0,0.099278,inconclusive
+breast_10x,PD14437a,0.0,0.076767,inconclusive
+breast_10x,PD11368a,0.0,0.007646,inconclusive
+breast_10x,PD4109a,0.0,0.02461,inconclusive
+breast_10x,PD4252a,0.0,0.190694,inconclusive
+breast_10x,PD24216a,0.0,0.073726,inconclusive
+breast_10x,PD13602a,0.0,0.542265,inconclusive
+breast_10x,PD8979a,0.0,0.001283,inconclusive
+breast_10x,PD7304a,0.0,0.011242,inconclusive
+breast_10x,PD4845a,0.0,0.003223,inconclusive
+breast_10x,PD23559a,0.0,0.121647,inconclusive
+breast_10x,PD11345a,0.0,0.013534,inconclusive
+breast_10x,PD11464a,0.0,0.001319,inconclusive
+breast_10x,PD24208a,0.0,0.018797,inconclusive
+breast_10x,PD4844a,0.0,0.998588,HRD
+breast_10x,PD4103a,0.0,0.008448,inconclusive
+breast_10x,PD7205a,0.0,0.039393,inconclusive
+breast_10x,PD24308a,0.0,0.079312,inconclusive
+breast_10x,PD18251a,0.0,0.554574,inconclusive
+breast_10x,PD13625a,0.0,0.099209,inconclusive
+breast_10x,PD11349a,0.0,0.045541,inconclusive
+breast_10x,PD8965a,0.0,0.018934,inconclusive
+breast_10x,PD24209a,0.0,0.021211,inconclusive
+breast_10x,PD4826a,0.0,0.008661,inconclusive
+breast_10x,PD11743a,0.0,0.050414,inconclusive
+breast_10x,PD18045a,0.0,0.002264,inconclusive
+breast_10x,PD24322a,0.0,0.030631,inconclusive
+breast_10x,PD7202a,0.0,0.003175,inconclusive
+breast_10x,PD7249a,0.0,0.005045,inconclusive
+breast_10x,PD18017a,0.0,0.014005,inconclusive
+breast_10x,PD6404a,0.0,0.400885,inconclusive
+breast_10x,PD24215a,0.0,0.461321,inconclusive
+breast_10x,PD6727b,0.0,0.131287,inconclusive
+breast_10x,PD8619a,0.0,0.034976,inconclusive
+breast_10x,PD7307a,0.0,0.002816,inconclusive
+breast_10x,PD11346a,0.0,0.037543,inconclusive
+breast_10x,PD6047a,0.0,0.001235,inconclusive
+breast_10x,PD4315a,0.0,0.00445,inconclusive
+breast_10x,PD24192a,0.0,0.999291,HRD
+breast_10x,PD6405a,0.0,0.000934,inconclusive
+breast_10x,PD9599a,0.0,0.015537,inconclusive
+breast_10x,PD13609a,0.0,0.035959,inconclusive
+breast_10x,PD13162a,0.0,0.051613,inconclusive
+breast_10x,PD4086a,0.0,0.461493,inconclusive
+breast_10x,PD18050a,0.0,0.018937,inconclusive
+breast_10x,PD11765a,0.0,0.018177,inconclusive
+breast_10x,PD22363a,0.0,0.996355,HRD
+breast_10x,PD5925a,0.0,0.996199,HRD
+breast_10x,PD24212a,0.0,0.996643,HRD
+breast_10x,PD8830a,0.0,0.512111,inconclusive
+breast_10x,PD13424a,0.0,0.000462,inconclusive
+breast_10x,PD8612a,0.0,0.01168,inconclusive
+breast_10x,PD18037a,0.0,0.336402,inconclusive
+breast_10x,PD7219a,0.0,0.032312,inconclusive
+breast_10x,PD13166a,0.0,0.05867,inconclusive
+breast_10x,PD4971a,0.0,0.002545,inconclusive
+breast_10x,PD9752a,0.0,0.009709,inconclusive
+breast_10x,PD14457a,0.0,0.009176,inconclusive
+breast_10x,PD22357a,0.0,0.062289,inconclusive
+breast_10x,PD8964a,0.0,0.999382,HRD
+breast_10x,PD6730b,0.0,0.338324,inconclusive
+breast_10x,PD7306a,0.0,0.009626,inconclusive
+breast_10x,PD4248a,0.0,0.021193,inconclusive
+breast_10x,PD4978a,0.0,0.003775,inconclusive
+breast_10x,PD11365a,0.0,0.000581,inconclusive
+breast_10x,PD9584a,0.0,0.002146,inconclusive
+breast_10x,PD24335a,0.0,0.2809,inconclusive
+breast_10x,PD13167a,0.0,0.094977,inconclusive
+breast_10x,PD18189a,0.0,0.019027,inconclusive
+breast_10x,PD13298a,0.0,0.017261,inconclusive
+breast_10x,PD11340a,0.0,0.259102,inconclusive
+breast_10x,PD13603a,0.0,0.001312,inconclusive
+breast_10x,PD6048a,0.0,0.25776,inconclusive
+breast_10x,PD7305a,0.0,0.025455,inconclusive
+breast_10x,PD9539a,0.0,0.004925,inconclusive
+breast_10x,PD9569a,0.0,0.076516,inconclusive
+breast_10x,PD9600a,0.0,0.002369,inconclusive
+breast_10x,PD9002a,0.0,0.001367,inconclusive
+breast_10x,PD5942a,0.0,0.023945,inconclusive
+breast_10x,PD11348a,0.0,0.002233,inconclusive
+breast_10x,PD24196a,0.0,0.513655,inconclusive
+breast_10x,PD4968a,0.0,0.041623,inconclusive
+breast_10x,PD5951a,0.0,0.035799,inconclusive
+breast_10x,PD13168a,0.0,0.00541,inconclusive
+breast_10x,PD24314a,0.0,0.088554,inconclusive
+breast_10x,PD13620a,0.0,0.066901,inconclusive
+breast_10x,PD8997a,0.0,0.071103,inconclusive
+breast_10x,PD10010a,0.0,0.010673,inconclusive
+breast_10x,PD13752a,0.0,0.054632,inconclusive
+breast_10x,PD11374a,0.0,0.001851,inconclusive
+breast_10x,PD11393a,0.0,0.006195,inconclusive
+breast_10x,PD13312a,0.0,0.012282,inconclusive
+breast_10x,PD22364a,0.0,0.024114,inconclusive
+breast_10x,PD6412a,0.0,0.000233,inconclusive
+breast_10x,PD24320a,0.0,0.00137,inconclusive
+breast_10x,PD9009a,0.0,0.004989,inconclusive
+breast_10x,PD14454a,0.0,3.3e-05,inconclusive
+breast_10x,PD5950a,0.0,0.020883,inconclusive
+breast_10x,PD24207a,0.0,0.048014,inconclusive
+breast_10x,PD24318a,0.0,0.091288,inconclusive
+breast_10x,PD11745a,0.0,0.016635,inconclusive
+breast_10x,PD9759a,0.0,0.000353,inconclusive
+breast_10x,PD22361a,0.0,0.007972,inconclusive
+breast_10x,PD5947a,0.0,0.069083,inconclusive
+breast_10x,PD24195a,0.0,0.006532,inconclusive
+breast_10x,PD24205a,0.0,0.996488,HRD
+breast_10x,PD6729a2,0.0,0.778705,HRD
+breast_10x,PD11336a,0.0,0.061911,inconclusive
+breast_10x,PD13606a,0.0,0.002867,inconclusive
+breast_10x,PD4198a,0.0,0.00052,inconclusive
+breast_10x,PD24206a,0.0,0.007697,inconclusive
+breast_10x,PD4962a,0.0,0.106637,inconclusive
+breast_10x,PD11462a,0.0,0.029065,inconclusive
+breast_10x,PD8998a,0.0,0.005377,inconclusive
+breast_10x,PD18022a,0.0,0.001597,inconclusive
+breast_10x,PD5944a,0.0,0.023149,inconclusive
+breast_10x,PD9582a,0.0,0.028852,inconclusive
+breast_10x,PD5928a,0.0,0.99697,HRD
+breast_10x,PD4975a,0.0,0.972943,HRD
+breast_10x,PD6719a,0.0,0.196425,inconclusive
+breast_10x,PD9760a,0.0,0.0102,inconclusive
+breast_10x,PD7240a,0.0,0.025122,inconclusive
+breast_10x,PD24327a,0.0,0.003514,inconclusive
+breast_10x,PD11343a,0.0,0.002604,inconclusive
+breast_10x,PD24194a,0.0,0.009834,inconclusive
+breast_10x,PD23569a,0.0,0.006386,inconclusive
+breast_10x,PD6733b,0.0,0.042827,inconclusive
+breast_10x,PD13163a,0.0,0.004362,inconclusive
+breast_10x,PD7203a,0.0,0.003621,inconclusive
+breast_10x,PD11397a,0.0,0.00313,inconclusive
+breast_10x,PD13302a,0.0,0.001414,inconclusive
+breast_10x,PD18031a,0.0,0.000651,inconclusive
+breast_10x,PD9605a,0.0,0.167199,inconclusive
+breast_10x,PD4605a,0.0,0.009771,inconclusive
+breast_10x,PD5959a,0.0,0.002854,inconclusive
+breast_10x,PD11761a,0.0,0.008799,inconclusive
+breast_10x,PD13626a,0.0,0.003276,inconclusive
+breast_10x,PD6720a,0.0,0.000374,inconclusive
+breast_10x,PD9754a,0.0,0.006734,inconclusive
+breast_10x,PD7206a,0.0,0.001301,inconclusive
+breast_10x,PD4976a,0.0,0.012582,inconclusive
+breast_10x,PD11385a,0.0,0.008049,inconclusive
+breast_10x,PD24199a,0.0,0.108277,inconclusive
+breast_10x,PD24217a,0.0,0.00115,inconclusive
+breast_10x,PD13605a,0.0,0.001965,inconclusive
+breast_10x,PD24220a,0.0,0.006984,inconclusive
+breast_10x,PD7069a,0.0,0.002146,inconclusive
+breast_10x,PD11347a,0.0,0.053293,inconclusive
+breast_10x,PD24219a,0.0,0.003127,inconclusive
+breast_10x,PD4199a,0.0,0.010727,inconclusive
+breast_10x,PD24329a,0.0,0.026034,inconclusive
+breast_10x,PD4088a,0.0,0.076236,inconclusive
+breast_10x,PD11344a,0.0,0.025289,inconclusive
+breast_10x,PD13608a,0.0,0.009992,inconclusive
+breast_10x,PD13770a,0.0,0.005266,inconclusive
+breast_10x,PD9756a,0.0,0.001167,inconclusive
+breast_10x,PD8999a,0.0,0.015698,inconclusive
+breast_10x,PD9065a,0.0,0.008691,inconclusive
+breast_10x,PD11752a,0.0,0.015365,inconclusive
+breast_10x,PD14471a,0.0,0.023871,inconclusive
+breast_10x,PD4970a,0.0,0.001529,inconclusive
+breast_10x,PD6046a,0.0,0.006154,inconclusive
+breast_10x,PD22365a,0.0,0.012258,inconclusive
+breast_10x,PD13765a,0.0,0.019849,inconclusive
+breast_10x,PD13630a,0.0,0.003361,inconclusive
+breast_10x,PD13428a,0.0,0.014008,inconclusive
+breast_10x,PD8995a,0.0,0.003363,inconclusive
+breast_10x,PD18264a,0.0,0.000412,inconclusive
+breast_10x,PD11360a,0.0,0.006651,inconclusive
+breast_10x,PD13607a,0.0,0.004549,inconclusive
+breast_10x,PD23550a,0.0,0.025555,inconclusive
+breast_10x,PD14461a,0.0,0.007112,inconclusive
+breast_10x,PD8973a,0.0,0.008101,inconclusive
+breast_10x,PD9589a,0.0,0.001666,inconclusive
+breast_10x,PD3989a,0.0,0.008602,inconclusive
+breast_10x,PD8615a,0.0,0.004985,inconclusive
+breast_10x,PD8981a,0.0,0.006227,inconclusive
+breast_10x,PD6466b,0.0,0.002275,inconclusive
+breast_10x,PD17994a,0.0,0.001045,inconclusive
+breast_10x,PD22251a,0.0,0.003088,inconclusive
+breast_10x,PD24336a,0.0,0.003679,inconclusive
+breast_10x,PD4192a,0.0,0.355465,inconclusive
+breast_10x,PD23560a,0.0,0.356632,inconclusive
+breast_10x,PD9567a,0.0,0.024743,inconclusive
+breast_10x,PD11369a,0.0,0.001545,inconclusive
+breast_10x,PD13307a,0.0,0.002888,inconclusive
+breast_10x,PD6417a,0.0,0.004195,inconclusive
+breast_10x,PD7344a,0.0,0.002642,inconclusive
+breast_10x,PD11364a,0.0,0.015079,inconclusive
+breast_10x,PD13766a,0.0,0.000842,inconclusive
+breast_10x,PD18049a,0.0,0.016342,inconclusive
+breast_10x,PD7199a,0.0,0.011985,inconclusive
+breast_10x,PD23564a,0.0,3e-06,inconclusive
+breast_10x,PD24332a,0.0,0.027723,inconclusive
+breast_10x,PD11388a,0.0,0.001389,inconclusive
+breast_10x,PD18047a,0.0,0.011196,inconclusive
+breast_10x,PD22362a,0.0,0.007653,inconclusive
+breast_10x,PD4613a,0.0,0.009479,inconclusive
+breast_10x,PD5937a,0.0,3e-06,inconclusive
+breast_10x,PD5961a,0.0,0.024951,inconclusive
+breast_10x,PD9694a,0.0,0.07772,inconclusive
+breast_10x,PD11342a,0.0,0.001164,inconclusive
+breast_10x,PD13422a,0.0,0.003403,inconclusive
+breast_10x,PD17973a,0.0,0.01119,inconclusive
+breast_10x,PD9847a,0.0,0.006359,inconclusive
+breast_10x,PD23579a,0.0,5.7e-05,inconclusive
+breast_10x,PD9541a,0.0,0.000503,inconclusive
+breast_10x,PD5953a,0.0,0.006672,inconclusive
+breast_10x,PD24221a,0.0,0.023446,inconclusive
+breast_10x,PD14473a,0.0,0.006416,inconclusive
+breast_10x,PD18101a,0.0,0.006061,inconclusive
+breast_10x,PD4606a,0.0,0.143989,inconclusive
+breast_10x,PD4977a,0.0,0.006629,inconclusive
+breast_10x,PD24214a,0.0,0.038764,inconclusive
+breast_10x,PD13164a,0.0,0.009574,inconclusive
+breast_10x,PD18769a,0.0,0.000815,inconclusive
+breast_10x,PD5946a,0.0,0.04052,inconclusive
+breast_10x,PD11760a,0.0,0.008449,inconclusive
+breast_10x,PD11341a,0.0,0.000401,inconclusive
+breast_10x,PD11766a,0.0,0.01051,inconclusive
+breast_10x,PD8996a,0.0,0.120839,inconclusive
+breast_10x,PD13753a,0.0,0.002986,inconclusive
+breast_10x,PD18046a,0.0,0.004342,inconclusive
+breast_10x,PD24224a,0.0,0.127613,inconclusive
+breast_10x,PD6044a,0.0,0.010845,inconclusive
+breast_10x,PD11380a,0.0,0.000373,inconclusive
+breast_10x,PD11740a,0.0,0.001638,inconclusive
+breast_10x,PD24223a,0.0,0.157845,inconclusive
+breast_10x,PD11769a,0.0,0.01243,inconclusive
+breast_10x,PD13767a,0.0,0.004907,inconclusive
+breast_10x,PD14460a,0.0,0.011149,inconclusive
+breast_10x,PD17981a,0.0,0.000731,inconclusive
+breast_10x,PD22359a,0.0,0.012203,inconclusive
+breast_10x,PD9467a,0.0,0.002219,inconclusive
+breast_10x,PD13757a,0.0,0.000802,inconclusive
+breast_10x,PD11366a,0.0,0.000556,inconclusive
+breast_10x,PD11376a,0.0,0.010909,inconclusive
+breast_10x,PD11741a,0.0,0.000286,inconclusive
+breast_10x,PD11367a,0.0,0.000117,inconclusive
+breast_10x,PD11395a,0.0,0.002784,inconclusive
+breast_10x,PD9574a,0.0,0.00277,inconclusive
+breast_10x,PD18188a,0.0,0.01659,inconclusive
+breast_10x,PD9577a,0.0,0.000649,inconclusive
+breast_10x,PD6418a,0.0,0.00251,inconclusive
+breast_10x,PD8617a,0.0,0.003219,inconclusive
+breast_10x,PD11389a,0.0,0.00046,inconclusive
+breast_10x,PD18728a,0.0,0.003746,inconclusive
+breast_10x,PD4085a,0.0,0.019158,inconclusive
+breast_10x,PD4261a,0.0,0.00599,inconclusive
+breast_10x,PD11391a,0.0,0.001759,inconclusive
+breast_10x,PD11355a,0.0,0.007164,inconclusive
+breast_10x,PD7220a,0.0,0.026318,inconclusive
+breast_10x,PD14465a,0.0,0.003347,inconclusive
+breast_10x,PD13754a,0.0,0.035685,inconclusive
+breast_10x,PD24218a,0.0,0.026304,inconclusive
+breast_10x,PD11339a,0.0,0.000951,inconclusive
+breast_10x,PD11816a,0.0,0.000217,inconclusive
+breast_10x,PD14467a,0.0,0.004935,inconclusive
+breast_10x,PD18751a,0.0,0.000153,inconclusive
+breast_10x,PD11337a,0.0,0.005247,inconclusive
+breast_10x,PD11762a,0.0,0.000997,inconclusive
+breast_10x,PD8609a,0.0,0.028958,inconclusive
+breast_10x,PD8977a,0.0,0.004578,inconclusive
+breast_10x,PD9063a,0.0,0.000394,inconclusive
+breast_10x,PD11396a,0.0,0.018803,inconclusive
+breast_10x,PD18257a,0.0,0.003195,inconclusive
+breast_10x,PD13623a,0.0,0.002973,inconclusive
+breast_10x,PD11370a,0.0,0.016961,inconclusive
+breast_10x,PD11381a,0.0,0.000628,inconclusive
+breast_10x,PD14472a,0.0,0.006731,inconclusive
+breast_10x,PD18247a,0.0,0.000629,inconclusive
+breast_10x,PD24302a,0.0,0.044874,inconclusive
+breast_10x,PD4225a,0.0,0.005526,inconclusive
+breast_10x,PD7221a,0.0,0.001577,inconclusive
+breast_10x,PD9573a,0.0,0.001436,inconclusive
+breast_10x,PD11386a,0.0,0.00265,inconclusive
+breast_10x,PD11398a,0.0,0.002482,inconclusive
+breast_10x,PD18149a,0.0,0.000514,inconclusive
+breast_10x,PD18258a,0.0,0.004023,inconclusive
+breast_10x,PD4069a,0.0,0.009294,inconclusive
+breast_10x,PD4607a,0.0,0.023738,inconclusive
+breast_10x,PD7204a,0.0,0.003786,inconclusive
+breast_10x,PD7322a,0.0,0.001155,inconclusive
+breast_10x,PD9572a,0.0,0.003857,inconclusive
+breast_10x,PD9755a,0.0,0.001528,inconclusive
+breast_10x,PD11352a,0.0,0.000404,inconclusive
+breast_10x,PD11384a,0.0,0.000815,inconclusive
+breast_10x,PD11402a,0.0,0.00046,inconclusive
+breast_10x,PD13310a,0.0,0.001144,inconclusive
+breast_10x,PD13761a,0.0,0.003514,inconclusive
+breast_10x,PD13762a,0.0,0.003206,inconclusive
+breast_10x,PD18100a,0.0,0.000903,inconclusive
+breast_10x,PD18775a,0.0,0.006251,inconclusive
+breast_10x,PD7209a,0.0,0.002527,inconclusive
+breast_10x,PD9067a,0.0,0.002832,inconclusive
+breast_10x,PD9591a,0.0,0.000316,inconclusive
+breast_10x,PD9761a,0.0,0.000246,inconclusive
+breast_10x,PD13760a,0.0,0.039438,inconclusive
+breast_10x,PD14441a,0.0,0.000224,inconclusive
+breast_10x,PD11753a,0.0,0.030038,inconclusive
+breast_10x,PD13763a,0.0,0.002004,inconclusive
+breast_10x,PD3851a,0.0,0.019065,inconclusive
+breast_10x,PD11744a,0.0,0.00083,inconclusive
+breast_10x,PD4985a,0.0,0.005686,inconclusive
+breast_10x,PD13756a,0.0,0.003367,inconclusive
+breast_10x,PD13420a,0.0,0.007938,inconclusive
+breast_10x,PD7210a,0.0,0.001332,inconclusive
+breast_10x,PD8618a,0.0,0.009354,inconclusive
+breast_10x,PD4986a,0.0,0.00412,inconclusive
+breast_10x,PD9581a,0.0,0.000391,inconclusive
+breast_10x,PD11819a,0.0,0.189551,inconclusive
+breast_10x,PD9606a,0.0,0.00056,inconclusive
+breast_10x,PD18269a,0.0,0.003864,inconclusive
+breast_10x,PD8622a,0.0,0.003827,inconclusive
+breast_10x,PD5936a,0.0,0.005283,inconclusive
+breast_10x,PD8623a,0.0,0.03646,inconclusive
+breast_10x,PD18748a,0.0,0.001015,inconclusive
+breast_10x,PD18754a,0.0,0.012583,inconclusive
+breast_10x,PD11357a,0.0,0.007309,inconclusive
+breast_10x,PD11399a,0.0,0.001422,inconclusive
+breast_10x,PD11767a,0.0,0.002128,inconclusive
+breast_10x,PD4264a,0.0,0.007845,inconclusive
+breast_10x,PD11375a,0.0,0.000861,inconclusive
+breast_10x,PD13631a,0.0,0.00486,inconclusive
+breast_10x,PD14459a,0.0,0.004524,inconclusive
+breast_10x,PD24204a,0.0,0.001613,inconclusive
+breast_10x,PD8828a,0.0,0.000326,inconclusive
+breast_10x,PD11338a,0.0,0.00059,inconclusive
+breast_10x,PD11361a,0.0,0.004349,inconclusive
+breast_10x,PD11394a,0.0,0.004688,inconclusive
+breast_10x,PD11756a,0.0,0.003602,inconclusive
+breast_10x,PD13758a,0.0,0.001129,inconclusive
+breast_10x,PD14439a,0.0,0.00195,inconclusive
+breast_10x,PD18116a,0.0,0.016255,inconclusive
+breast_10x,PD18756a,0.0,0.018386,inconclusive
+breast_10x,PD18776a,0.0,8.3e-05,inconclusive
+breast_10x,PD4076a,0.0,0.004685,inconclusive
+breast_10x,PD4965a,0.0,0.000837,inconclusive
+breast_10x,PD13306a,0.0,0.000323,inconclusive
+breast_10x,PD13419a,0.0,0.02128,inconclusive
+breast_10x,PD13629a,0.0,0.000388,inconclusive
+breast_10x,PD13755a,0.0,0.001426,inconclusive
+breast_10x,PD13768a,0.0,0.000489,inconclusive
+breast_10x,PD14432a,0.0,0.002075,inconclusive
+breast_10x,PD14456a,0.0,0.008329,inconclusive
+breast_10x,PD14468a,0.0,0.011322,inconclusive
+breast_10x,PD17991a,0.0,0.000373,inconclusive
+breast_10x,PD18749a,0.0,0.009007,inconclusive
+breast_10x,PD23570a,0.0,0.050596,inconclusive
+breast_10x,PD24193a,0.0,1.5e-05,inconclusive
+breast_10x,PD24225a,0.0,0.035537,inconclusive
+breast_10x,PD24307a,0.0,0.019345,inconclusive
+breast_10x,PD4072a,0.0,0.000694,inconclusive
+breast_10x,PD4194a,0.0,0.001019,inconclusive
+breast_10x,PD4266a,0.0,0.024405,inconclusive
+breast_10x,PD4967a,0.0,0.000364,inconclusive
+breast_10x,PD6016a2,0.0,0.000606,inconclusive
+breast_10x,PD6045a,0.0,0.106763,inconclusive
+breast_10x,PD7214a,0.0,0.000594,inconclusive
+breast_10x,PD8620a,0.0,0.00586,inconclusive
+breast_10x,PD9001a,0.0,0.003185,inconclusive
+breast_10x,PD9597a,0.0,0.000589,inconclusive
+breast_10x,PD9842a,0.0,0.002165,inconclusive
+breast_10x,PD11358a,0.0,0.000153,inconclusive
+breast_10x,PD11359a,0.0,0.001869,inconclusive
+breast_10x,PD11383a,0.0,0.000642,inconclusive
+breast_10x,PD13304a,0.0,0.020932,inconclusive
+breast_10x,PD13416a,0.0,0.000788,inconclusive
+breast_10x,PD13426a,0.0,0.01074,inconclusive
+breast_10x,PD13427a,0.0,0.002892,inconclusive
+breast_10x,PD13618a,0.0,0.001831,inconclusive
+breast_10x,PD13619a,0.0,0.005459,inconclusive
+breast_10x,PD14433a,0.0,0.000304,inconclusive
+breast_10x,PD14450a,0.0,0.005608,inconclusive
+breast_10x,PD14458a,0.0,0.002391,inconclusive
+breast_10x,PD14462a,0.0,0.013722,inconclusive
+breast_10x,PD18768a,0.0,0.009316,inconclusive
+breast_10x,PD18771a,0.0,0.003039,inconclusive
+breast_10x,PD22036a,0.0,0.003955,inconclusive
+breast_10x,PD4267a,0.0,0.000349,inconclusive
+breast_10x,PD4969a,0.0,0.001458,inconclusive
+breast_10x,PD4972a,0.0,0.00678,inconclusive
+breast_10x,PD4981a,0.0,0.000371,inconclusive
+breast_10x,PD4982a,0.0,0.000166,inconclusive
+breast_10x,PD4983a,0.0,0.006358,inconclusive
+breast_10x,PD6041a,0.0,0.003469,inconclusive
+breast_10x,PD6711a2,0.0,0.002933,inconclusive
+breast_10x,PD7207a,0.0,0.003363,inconclusive
+breast_10x,PD7218a,0.0,0.003506,inconclusive
+breast_10x,PD9570a,0.0,0.000438,inconclusive
+breast_10x,PD9578a,0.0,0.000321,inconclusive
+breast_10x,PD9843a,0.0,0.001137,inconclusive
+breast_10x,PD9844a,0.0,0.000264,inconclusive
+breast_10x,PD9845a,0.0,0.001094,inconclusive
+breast_exome,PD4875a,,0.011664,inconclusive
+breast_exome,PD13418a,,0.62865,inconclusive
+breast_exome,PD6416a,,0.011664,inconclusive
+breast_exome,PD14442a,,0.011664,inconclusive
+breast_exome,PD24333a,,0.965076,HRD
+breast_exome,PD23561a,,0.000365,inconclusive
+breast_exome,PD23565a,,0.011664,inconclusive
+breast_exome,PD13604a,,0.069432,inconclusive
+breast_exome,PD24189a,,5.7e-05,inconclusive
+breast_exome,PD24326a,,0.011664,inconclusive
+breast_exome,PD7067a,,3.6e-05,inconclusive
+breast_exome,PD11372a,,0.62865,inconclusive
+breast_exome,PD7341a,,0.011664,inconclusive
+breast_exome,PD6414a,,0.000107,inconclusive
+breast_exome,PD5948a,1.0,0.999042,HRD
+breast_exome,PD13296a,1.0,0.99942,HRD
+breast_exome,PD22355a,1.0,0.994905,HRD
+breast_exome,PD9702a,1.0,0.907341,HRD
+breast_exome,PD24337a,1.0,0.000211,inconclusive
+breast_exome,PD24202a,1.0,0.992091,HRD
+breast_exome,PD5945a,1.0,0.352996,inconclusive
+breast_exome,PD6413a,1.0,0.999712,HRD
+breast_exome,PD5935a,1.0,0.995418,HRD
+breast_exome,PD13297a,1.0,0.989915,HRD
+breast_exome,PD23578a,1.0,0.000235,inconclusive
+breast_exome,PD23574a,1.0,0.076477,inconclusive
+breast_exome,PD13299a,1.0,0.980051,HRD
+breast_exome,PD10014a,1.0,0.018111,inconclusive
+breast_exome,PD8980a,1.0,0.926621,HRD
+breast_exome,PD23562a,1.0,0.999712,HRD
+breast_exome,PD4107a,1.0,0.077027,inconclusive
+breast_exome,PD5930a,1.0,3.6e-05,inconclusive
+breast_exome,PD8832a,1.0,0.953329,HRD
+breast_exome,PD9004a,1.0,0.388444,inconclusive
+breast_exome,PD13627a,1.0,0.999952,HRD
+breast_exome,PD13771a,1.0,0.818603,HRD
+breast_exome,PD11327a,1.0,0.000281,inconclusive
+breast_exome,PD3905a,1.0,3.6e-05,inconclusive
+breast_exome,PD6731a2,1.0,3.6e-05,inconclusive
+breast_exome,PD4604a,1.0,0.654551,inconclusive
+breast_exome,PD24186a,1.0,0.999712,HRD
+breast_exome,PD23558a,1.0,0.000254,inconclusive
+breast_exome,PD4959a,1.0,0.62865,inconclusive
+breast_exome,PD24191a,1.0,0.904598,HRD
+breast_exome,PD8610a,1.0,0.999944,HRD
+breast_exome,PD22358a,1.0,3.6e-05,inconclusive
+breast_exome,PD18259a,1.0,3.6e-05,inconclusive
+breast_exome,PD4006a,1.0,0.927395,HRD
+breast_exome,PD6406a,1.0,3.6e-05,inconclusive
+breast_exome,PD4005a,1.0,3.6e-05,inconclusive
+breast_exome,PD3890a,1.0,3.6e-05,inconclusive
+breast_exome,PD8621a,1.0,0.528565,inconclusive
+breast_exome,PD4956a,1.0,0.982297,HRD
+breast_exome,PD4953a,1.0,0.999712,HRD
+breast_exome,PD4952a,1.0,0.999867,HRD
+breast_exome,PD4955a,1.0,0.999209,HRD
+breast_exome,PD3904a,1.0,0.853142,HRD
+breast_exome,PD4874a,1.0,0.62865,inconclusive
+breast_exome,PD4954a,1.0,0.652216,inconclusive
+breast_exome,PD3945a,1.0,0.886823,HRD
+breast_exome,PD4876a,1.0,3.6e-05,inconclusive
+breast_exome,PD4116a,1.0,0.982545,HRD
+breast_exome,PD8969a,1.0,0.995712,HRD
+breast_exome,PD4872a,1.0,0.011664,inconclusive
+breast_exome,PD4115a,1.0,0.328615,inconclusive
+breast_exome,PD4958a,1.0,0.994588,HRD
+breast_exome,PD4957a,1.0,0.011664,inconclusive
+breast_exome,PD4951a,1.0,3.6e-05,inconclusive
+breast_exome,PD7217a,1.0,0.000253,inconclusive
+breast_exome,PD9592a,1.0,0.999652,HRD
+breast_exome,PD7211a,1.0,0.99996,HRD
+breast_exome,PD8611a,1.0,0.994421,HRD
+breast_exome,PD11751a,1.0,0.998966,HRD
+breast_exome,PD11748a,1.0,0.995528,HRD
+breast_exome,PD8652a2,1.0,0.998887,HRD
+breast_exome,PD6415a,1.0,0.965076,HRD
+breast_exome,PD7250a,1.0,0.98637,HRD
+breast_exome,PD6684a,1.0,0.596758,inconclusive
+breast_exome,PD11750a,1.0,0.00023,inconclusive
+breast_exome,PD13311a,1.0,4.1e-05,inconclusive
+breast_exome,PD6411a,1.0,0.000226,inconclusive
+breast_exome,PD11755a,1.0,0.011664,inconclusive
+breast_exome,PD6409a,1.0,0.999944,HRD
+breast_exome,PD5960a,1.0,0.62865,inconclusive
+breast_exome,PD9585a,1.0,0.922336,HRD
+breast_exome,PD7215a,1.0,0.011664,inconclusive
+breast_exome,PD11742a,1.0,0.62865,inconclusive
+breast_exome,PD8984a,1.0,0.083863,inconclusive
+breast_exome,PD9000a,1.0,0.999699,HRD
+breast_exome,PD6042a,1.0,0.999712,HRD
+breast_exome,PD8978a,1.0,0.918162,HRD
+breast_exome,PD5964a,0.0,3.6e-05,inconclusive
+breast_exome,PD7201a,0.0,0.011664,inconclusive
+breast_exome,PD8614a,0.0,0.000107,inconclusive
+breast_exome,PD6722a,0.0,0.00455,inconclusive
+breast_exome,PD14435a,0.0,3.6e-05,inconclusive
+breast_exome,PD9604a,0.0,0.00026,inconclusive
+breast_exome,PD6422a,0.0,3.6e-05,inconclusive
+breast_exome,PD7243a,0.0,3.6e-05,inconclusive
+breast_exome,PD11818a,0.0,0.000107,inconclusive
+breast_exome,PD18734a,0.0,0.999712,HRD
+breast_exome,PD9579a,0.0,0.011664,inconclusive
+breast_exome,PD9193a,0.0,0.011664,inconclusive
+breast_exome,PD7238a,0.0,0.00455,inconclusive
+breast_exome,PD9593a,0.0,0.011664,inconclusive
+breast_exome,PD18733a,0.0,3.6e-05,inconclusive
+breast_exome,PD6721a,0.0,0.011664,inconclusive
+breast_exome,PD18730a,0.0,0.011664,inconclusive
+breast_exome,PD9544a,0.0,0.011664,inconclusive
+breast_exome,PD4836a,0.0,3.6e-05,inconclusive
+breast_exome,PD4841a,0.0,0.013307,inconclusive
+breast_exome,PD18024a,0.0,0.680405,inconclusive
+breast_exome,PD4833a,0.0,0.903527,HRD
+breast_exome,PD5956a,0.0,0.027669,inconclusive
+breast_exome,PD7321a,0.0,0.128938,inconclusive
+breast_exome,PD5934a,0.0,0.995937,HRD
+breast_exome,PD9064a,0.0,0.967738,HRD
+breast_exome,PD7426a,0.0,0.555817,inconclusive
+breast_exome,PD7428a,0.0,0.992017,HRD
+breast_exome,PD7066a,0.0,0.011664,inconclusive
+breast_exome,PD9696a,0.0,0.011664,inconclusive
+breast_exome,PD24197a,0.0,0.999964,HRD
+breast_exome,PD9576a,0.0,0.940431,HRD
+breast_exome,PD5932a,0.0,0.999722,HRD
+breast_exome,PD11326a,0.0,0.924667,HRD
+breast_exome,PD8982a,0.0,0.377643,inconclusive
+breast_exome,PD24201a,0.0,0.000316,inconclusive
+breast_exome,PD18020a,0.0,0.000296,inconclusive
+breast_exome,PD7248a,0.0,0.999963,HRD
+breast_exome,PD23577a,0.0,3.6e-05,inconclusive
+breast_exome,PD24303a,0.0,0.011664,inconclusive
+breast_exome,PD23567a,0.0,0.99449,HRD
+breast_exome,PD6410a,0.0,3.6e-05,inconclusive
+breast_exome,PD23566a,0.0,4.1e-05,inconclusive
+breast_exome,PD10011a,0.0,0.013307,inconclusive
+breast_exome,PD13165a,0.0,3.6e-05,inconclusive
+breast_exome,PD4847a,0.0,0.994495,HRD
+breast_exome,PD22366a,0.0,0.62865,inconclusive
+breast_exome,PD9571a,0.0,0.011664,inconclusive
+breast_exome,PD23554a,0.0,0.072618,inconclusive
+breast_exome,PD9595a,0.0,0.979197,HRD
+breast_exome,PD8660a2,0.0,0.62865,inconclusive
+breast_exome,PD24182a,0.0,0.315638,inconclusive
+breast_exome,PD6043a,0.0,0.013307,inconclusive
+breast_exome,PD7316a,0.0,0.069432,inconclusive
+breast_exome,PD24306a,0.0,0.011664,inconclusive
+breast_exome,PD23563a,0.0,0.071928,inconclusive
+breast_exome,PD24325a,0.0,0.000217,inconclusive
+breast_exome,PD4255a,0.0,0.011664,inconclusive
+breast_exome,PD11757a,0.0,0.011664,inconclusive
+breast_exome,PD11465a,0.0,3.6e-05,inconclusive
+breast_exome,PD9568a,0.0,0.766999,HRD
+breast_exome,PD13425a,0.0,0.213787,inconclusive
+breast_exome,PD14453a,0.0,0.62865,inconclusive
+breast_exome,PD6728b,0.0,0.011664,inconclusive
+breast_exome,PD9575a,0.0,0.383696,inconclusive
+breast_exome,PD22360a,0.0,0.000254,inconclusive
+breast_exome,PD9464a,0.0,0.013307,inconclusive
+breast_exome,PD18048a,0.0,3.6e-05,inconclusive
+breast_exome,PD11379a,0.0,0.069432,inconclusive
+breast_exome,PD24304a,0.0,0.999902,HRD
+breast_exome,PD24190a,0.0,0.005027,inconclusive
+breast_exome,PD6732b,0.0,0.011664,inconclusive
+breast_exome,PD13764a,0.0,3.6e-05,inconclusive
+breast_exome,PD13622a,0.0,0.069432,inconclusive
+breast_exome,PD4980a,0.0,0.62865,inconclusive
+breast_exome,PD24200a,0.0,0.033433,inconclusive
+breast_exome,PD14437a,0.0,0.999712,HRD
+breast_exome,PD11368a,0.0,0.013307,inconclusive
+breast_exome,PD4109a,0.0,3.6e-05,inconclusive
+breast_exome,PD4252a,0.0,0.011664,inconclusive
+breast_exome,PD24216a,0.0,3.6e-05,inconclusive
+breast_exome,PD13602a,0.0,0.965076,HRD
+breast_exome,PD8979a,0.0,3.6e-05,inconclusive
+breast_exome,PD7304a,0.0,0.000107,inconclusive
+breast_exome,PD4845a,0.0,0.013307,inconclusive
+breast_exome,PD23559a,0.0,0.965076,HRD
+breast_exome,PD11345a,0.0,3.6e-05,inconclusive
+breast_exome,PD11464a,0.0,0.011664,inconclusive
+breast_exome,PD24208a,0.0,0.011664,inconclusive
+breast_exome,PD4844a,0.0,0.997876,HRD
+breast_exome,PD4103a,0.0,3.6e-05,inconclusive
+breast_exome,PD7205a,0.0,3.6e-05,inconclusive
+breast_exome,PD24308a,0.0,0.999712,HRD
+breast_exome,PD18251a,0.0,0.013307,inconclusive
+breast_exome,PD13625a,0.0,0.62865,inconclusive
+breast_exome,PD11349a,0.0,0.013307,inconclusive
+breast_exome,PD8965a,0.0,3.6e-05,inconclusive
+breast_exome,PD24209a,0.0,0.011664,inconclusive
+breast_exome,PD4826a,0.0,3.6e-05,inconclusive
+breast_exome,PD11743a,0.0,0.999712,HRD
+breast_exome,PD18045a,0.0,0.027669,inconclusive
+breast_exome,PD24322a,0.0,3.6e-05,inconclusive
+breast_exome,PD7202a,0.0,0.069432,inconclusive
+breast_exome,PD7249a,0.0,0.011664,inconclusive
+breast_exome,PD18017a,0.0,0.000107,inconclusive
+breast_exome,PD6404a,0.0,0.011664,inconclusive
+breast_exome,PD24215a,0.0,0.865787,HRD
+breast_exome,PD6727b,0.0,3.6e-05,inconclusive
+breast_exome,PD8619a,0.0,3.6e-05,inconclusive
+breast_exome,PD7307a,0.0,0.011664,inconclusive
+breast_exome,PD11346a,0.0,0.999902,HRD
+breast_exome,PD6047a,0.0,3.6e-05,inconclusive
+breast_exome,PD4315a,0.0,3.6e-05,inconclusive
+breast_exome,PD24192a,0.0,0.934574,HRD
+breast_exome,PD6405a,0.0,0.011664,inconclusive
+breast_exome,PD9599a,0.0,0.013307,inconclusive
+breast_exome,PD13609a,0.0,3.6e-05,inconclusive
+breast_exome,PD13162a,0.0,0.011664,inconclusive
+breast_exome,PD4086a,0.0,0.011664,inconclusive
+breast_exome,PD18050a,0.0,0.62865,inconclusive
+breast_exome,PD11765a,0.0,0.011664,inconclusive
+breast_exome,PD22363a,0.0,0.929521,HRD
+breast_exome,PD5925a,0.0,0.000247,inconclusive
+breast_exome,PD24212a,0.0,0.99996,HRD
+breast_exome,PD8830a,0.0,0.076972,inconclusive
+breast_exome,PD13424a,0.0,3.6e-05,inconclusive
+breast_exome,PD8612a,0.0,3.6e-05,inconclusive
+breast_exome,PD18037a,0.0,0.999712,HRD
+breast_exome,PD7219a,0.0,3.6e-05,inconclusive
+breast_exome,PD13166a,0.0,3.6e-05,inconclusive
+breast_exome,PD4971a,0.0,0.999712,HRD
+breast_exome,PD9752a,0.0,0.011664,inconclusive
+breast_exome,PD14457a,0.0,0.011664,inconclusive
+breast_exome,PD22357a,0.0,0.62865,inconclusive
+breast_exome,PD8964a,0.0,0.995505,HRD
+breast_exome,PD6730b,0.0,0.999961,HRD
+breast_exome,PD7306a,0.0,0.013307,inconclusive
+breast_exome,PD4248a,0.0,0.011664,inconclusive
+breast_exome,PD4978a,0.0,0.011664,inconclusive
+breast_exome,PD11365a,0.0,0.002162,inconclusive
+breast_exome,PD9584a,0.0,0.011664,inconclusive
+breast_exome,PD24335a,0.0,3.6e-05,inconclusive
+breast_exome,PD13167a,0.0,0.011664,inconclusive
+breast_exome,PD18189a,0.0,0.62865,inconclusive
+breast_exome,PD13298a,0.0,0.213787,inconclusive
+breast_exome,PD11340a,0.0,0.62865,inconclusive
+breast_exome,PD13603a,0.0,0.62865,inconclusive
+breast_exome,PD6048a,0.0,0.999712,HRD
+breast_exome,PD7305a,0.0,0.011664,inconclusive
+breast_exome,PD9539a,0.0,3.6e-05,inconclusive
+breast_exome,PD9569a,0.0,3.6e-05,inconclusive
+breast_exome,PD9600a,0.0,0.62865,inconclusive
+breast_exome,PD9002a,0.0,0.62865,inconclusive
+breast_exome,PD5942a,0.0,0.011664,inconclusive
+breast_exome,PD11348a,0.0,3.6e-05,inconclusive
+breast_exome,PD24196a,0.0,0.000107,inconclusive
+breast_exome,PD4968a,0.0,0.069432,inconclusive
+breast_exome,PD5951a,0.0,3.6e-05,inconclusive
+breast_exome,PD13168a,0.0,0.011664,inconclusive
+breast_exome,PD24314a,0.0,0.011664,inconclusive
+breast_exome,PD13620a,0.0,3.6e-05,inconclusive
+breast_exome,PD8997a,0.0,3.6e-05,inconclusive
+breast_exome,PD10010a,0.0,0.069432,inconclusive
+breast_exome,PD13752a,0.0,0.965076,HRD
+breast_exome,PD11374a,0.0,3.6e-05,inconclusive
+breast_exome,PD11393a,0.0,0.62865,inconclusive
+breast_exome,PD13312a,0.0,0.069432,inconclusive
+breast_exome,PD22364a,0.0,0.965076,HRD
+breast_exome,PD6412a,0.0,0.000135,inconclusive
+breast_exome,PD24320a,0.0,0.002162,inconclusive
+breast_exome,PD9009a,0.0,3.6e-05,inconclusive
+breast_exome,PD14454a,0.0,3.6e-05,inconclusive
+breast_exome,PD5950a,0.0,0.011664,inconclusive
+breast_exome,PD24207a,0.0,0.999712,HRD
+breast_exome,PD24318a,0.0,3.6e-05,inconclusive
+breast_exome,PD11745a,0.0,3.6e-05,inconclusive
+breast_exome,PD9759a,0.0,3.6e-05,inconclusive
+breast_exome,PD22361a,0.0,0.999712,HRD
+breast_exome,PD5947a,0.0,0.011664,inconclusive
+breast_exome,PD24195a,0.0,0.011664,inconclusive
+breast_exome,PD24205a,0.0,0.069432,inconclusive
+breast_exome,PD6729a2,0.0,0.999712,HRD
+breast_exome,PD11336a,0.0,3.6e-05,inconclusive
+breast_exome,PD13606a,0.0,0.011664,inconclusive
+breast_exome,PD4198a,0.0,0.011664,inconclusive
+breast_exome,PD24206a,0.0,0.62865,inconclusive
+breast_exome,PD4962a,0.0,0.011664,inconclusive
+breast_exome,PD11462a,0.0,0.00455,inconclusive
+breast_exome,PD8998a,0.0,0.011664,inconclusive
+breast_exome,PD18022a,0.0,0.011664,inconclusive
+breast_exome,PD5944a,0.0,3.6e-05,inconclusive
+breast_exome,PD9582a,0.0,0.011664,inconclusive
+breast_exome,PD5928a,0.0,0.653372,inconclusive
+breast_exome,PD4975a,0.0,0.999954,HRD
+breast_exome,PD6719a,0.0,0.62865,inconclusive
+breast_exome,PD9760a,0.0,0.00455,inconclusive
+breast_exome,PD7240a,0.0,3.6e-05,inconclusive
+breast_exome,PD24327a,0.0,0.62865,inconclusive
+breast_exome,PD11343a,0.0,0.999712,HRD
+breast_exome,PD24194a,0.0,0.62865,inconclusive
+breast_exome,PD23569a,0.0,0.033433,inconclusive
+breast_exome,PD6733b,0.0,0.999712,HRD
+breast_exome,PD13163a,0.0,0.069432,inconclusive
+breast_exome,PD7203a,0.0,0.999712,HRD
+breast_exome,PD11397a,0.0,3.6e-05,inconclusive
+breast_exome,PD13302a,0.0,3.6e-05,inconclusive
+breast_exome,PD18031a,0.0,0.999712,HRD
+breast_exome,PD9605a,0.0,0.069432,inconclusive
+breast_exome,PD4605a,0.0,0.62865,inconclusive
+breast_exome,PD5959a,0.0,0.011664,inconclusive
+breast_exome,PD11761a,0.0,3.6e-05,inconclusive
+breast_exome,PD13626a,0.0,3.6e-05,inconclusive
+breast_exome,PD6720a,0.0,3.6e-05,inconclusive
+breast_exome,PD9754a,0.0,3.6e-05,inconclusive
+breast_exome,PD7206a,0.0,3.6e-05,inconclusive
+breast_exome,PD4976a,0.0,0.011664,inconclusive
+breast_exome,PD11385a,0.0,3.6e-05,inconclusive
+breast_exome,PD24199a,0.0,0.011664,inconclusive
+breast_exome,PD24217a,0.0,0.011664,inconclusive
+breast_exome,PD13605a,0.0,0.000107,inconclusive
+breast_exome,PD24220a,0.0,0.62865,inconclusive
+breast_exome,PD7069a,0.0,0.999712,HRD
+breast_exome,PD11347a,0.0,3.6e-05,inconclusive
+breast_exome,PD24219a,0.0,0.033433,inconclusive
+breast_exome,PD4199a,0.0,3.6e-05,inconclusive
+breast_exome,PD24329a,0.0,3.6e-05,inconclusive
+breast_exome,PD4088a,0.0,0.033433,inconclusive
+breast_exome,PD11344a,0.0,0.011664,inconclusive
+breast_exome,PD13608a,0.0,0.62865,inconclusive
+breast_exome,PD13770a,0.0,3.6e-05,inconclusive
+breast_exome,PD9756a,0.0,0.965076,HRD
+breast_exome,PD8999a,0.0,0.033433,inconclusive
+breast_exome,PD9065a,0.0,3.6e-05,inconclusive
+breast_exome,PD11752a,0.0,3.6e-05,inconclusive
+breast_exome,PD14471a,0.0,0.999712,HRD
+breast_exome,PD4970a,0.0,0.011664,inconclusive
+breast_exome,PD6046a,0.0,0.013307,inconclusive
+breast_exome,PD22365a,0.0,0.999902,HRD
+breast_exome,PD13765a,0.0,3.6e-05,inconclusive
+breast_exome,PD13630a,0.0,0.011664,inconclusive
+breast_exome,PD13428a,0.0,3.6e-05,inconclusive
+breast_exome,PD8995a,0.0,0.999712,HRD
+breast_exome,PD18264a,0.0,3.6e-05,inconclusive
+breast_exome,PD11360a,0.0,3.6e-05,inconclusive
+breast_exome,PD13607a,0.0,3.6e-05,inconclusive
+breast_exome,PD23550a,0.0,3.6e-05,inconclusive
+breast_exome,PD14461a,0.0,0.033433,inconclusive
+breast_exome,PD8973a,0.0,3.6e-05,inconclusive
+breast_exome,PD9589a,0.0,3.6e-05,inconclusive
+breast_exome,PD3989a,0.0,3.6e-05,inconclusive
+breast_exome,PD8615a,0.0,0.011664,inconclusive
+breast_exome,PD8981a,0.0,0.62865,inconclusive
+breast_exome,PD6466b,0.0,0.011664,inconclusive
+breast_exome,PD17994a,0.0,3.6e-05,inconclusive
+breast_exome,PD22251a,0.0,0.999902,HRD
+breast_exome,PD24336a,0.0,0.011664,inconclusive
+breast_exome,PD4192a,0.0,0.999712,HRD
+breast_exome,PD23560a,0.0,0.011664,inconclusive
+breast_exome,PD9567a,0.0,3.6e-05,inconclusive
+breast_exome,PD11369a,0.0,3.6e-05,inconclusive
+breast_exome,PD13307a,0.0,3.6e-05,inconclusive
+breast_exome,PD6417a,0.0,0.069432,inconclusive
+breast_exome,PD7344a,0.0,0.000107,inconclusive
+breast_exome,PD11364a,0.0,0.62865,inconclusive
+breast_exome,PD13766a,0.0,3.6e-05,inconclusive
+breast_exome,PD18049a,0.0,3.6e-05,inconclusive
+breast_exome,PD7199a,0.0,0.033433,inconclusive
+breast_exome,PD23564a,0.0,7.1e-05,inconclusive
+breast_exome,PD24332a,0.0,0.999712,HRD
+breast_exome,PD11388a,0.0,0.011664,inconclusive
+breast_exome,PD18047a,0.0,0.011664,inconclusive
+breast_exome,PD22362a,0.0,3.6e-05,inconclusive
+breast_exome,PD4613a,0.0,0.011664,inconclusive
+breast_exome,PD5937a,0.0,4.5e-05,inconclusive
+breast_exome,PD5961a,0.0,0.62865,inconclusive
+breast_exome,PD9694a,0.0,3.6e-05,inconclusive
+breast_exome,PD11342a,0.0,0.013307,inconclusive
+breast_exome,PD13422a,0.0,0.179448,inconclusive
+breast_exome,PD17973a,0.0,0.033433,inconclusive
+breast_exome,PD9847a,0.0,0.00455,inconclusive
+breast_exome,PD23579a,0.0,4.6e-05,inconclusive
+breast_exome,PD9541a,0.0,3.6e-05,inconclusive
+breast_exome,PD5953a,0.0,0.038026,inconclusive
+breast_exome,PD24221a,0.0,0.033433,inconclusive
+breast_exome,PD14473a,0.0,0.011664,inconclusive
+breast_exome,PD18101a,0.0,0.000107,inconclusive
+breast_exome,PD4606a,0.0,0.033433,inconclusive
+breast_exome,PD4977a,0.0,3.6e-05,inconclusive
+breast_exome,PD24214a,0.0,3.6e-05,inconclusive
+breast_exome,PD13164a,0.0,0.011664,inconclusive
+breast_exome,PD18769a,0.0,0.011664,inconclusive
+breast_exome,PD5946a,0.0,3.6e-05,inconclusive
+breast_exome,PD11760a,0.0,0.965076,HRD
+breast_exome,PD11341a,0.0,0.011664,inconclusive
+breast_exome,PD11766a,0.0,0.011664,inconclusive
+breast_exome,PD8996a,0.0,0.069432,inconclusive
+breast_exome,PD13753a,0.0,3.6e-05,inconclusive
+breast_exome,PD18046a,0.0,0.027669,inconclusive
+breast_exome,PD24224a,0.0,0.011664,inconclusive
+breast_exome,PD6044a,0.0,0.832268,HRD
+breast_exome,PD11380a,0.0,3.6e-05,inconclusive
+breast_exome,PD11740a,0.0,0.011664,inconclusive
+breast_exome,PD24223a,0.0,0.011664,inconclusive
+breast_exome,PD11769a,0.0,0.033433,inconclusive
+breast_exome,PD13767a,0.0,3.6e-05,inconclusive
+breast_exome,PD14460a,0.0,3.6e-05,inconclusive
+breast_exome,PD17981a,0.0,3.6e-05,inconclusive
+breast_exome,PD22359a,0.0,0.011664,inconclusive
+breast_exome,PD9467a,0.0,0.999712,HRD
+breast_exome,PD13757a,0.0,0.000107,inconclusive
+breast_exome,PD11366a,0.0,3.6e-05,inconclusive
+breast_exome,PD11376a,0.0,0.999712,HRD
+breast_exome,PD11741a,0.0,3.6e-05,inconclusive
+breast_exome,PD11367a,0.0,0.000228,inconclusive
+breast_exome,PD11395a,0.0,3.6e-05,inconclusive
+breast_exome,PD9574a,0.0,0.033433,inconclusive
+breast_exome,PD18188a,0.0,0.62865,inconclusive
+breast_exome,PD9577a,0.0,3.6e-05,inconclusive
+breast_exome,PD6418a,0.0,3.6e-05,inconclusive
+breast_exome,PD8617a,0.0,3.6e-05,inconclusive
+breast_exome,PD11389a,0.0,0.00455,inconclusive
+breast_exome,PD18728a,0.0,0.011664,inconclusive
+breast_exome,PD4085a,0.0,3.6e-05,inconclusive
+breast_exome,PD4261a,0.0,0.999712,HRD
+breast_exome,PD11391a,0.0,0.011664,inconclusive
+breast_exome,PD11355a,0.0,0.000107,inconclusive
+breast_exome,PD7220a,0.0,3.6e-05,inconclusive
+breast_exome,PD14465a,0.0,3.6e-05,inconclusive
+breast_exome,PD13754a,0.0,3.6e-05,inconclusive
+breast_exome,PD24218a,0.0,3.6e-05,inconclusive
+breast_exome,PD11339a,0.0,3.6e-05,inconclusive
+breast_exome,PD11816a,0.0,0.62865,inconclusive
+breast_exome,PD14467a,0.0,0.011664,inconclusive
+breast_exome,PD18751a,0.0,0.011664,inconclusive
+breast_exome,PD11337a,0.0,0.011664,inconclusive
+breast_exome,PD11762a,0.0,0.011664,inconclusive
+breast_exome,PD8609a,0.0,0.00455,inconclusive
+breast_exome,PD8977a,0.0,0.965076,HRD
+breast_exome,PD9063a,0.0,0.011664,inconclusive
+breast_exome,PD11396a,0.0,0.011664,inconclusive
+breast_exome,PD18257a,0.0,0.033433,inconclusive
+breast_exome,PD13623a,0.0,0.011664,inconclusive
+breast_exome,PD11370a,0.0,0.033433,inconclusive
+breast_exome,PD11381a,0.0,0.999712,HRD
+breast_exome,PD14472a,0.0,3.6e-05,inconclusive
+breast_exome,PD18247a,0.0,0.069432,inconclusive
+breast_exome,PD24302a,0.0,0.011664,inconclusive
+breast_exome,PD4225a,0.0,0.011664,inconclusive
+breast_exome,PD7221a,0.0,3.6e-05,inconclusive
+breast_exome,PD9573a,0.0,3.6e-05,inconclusive
+breast_exome,PD11386a,0.0,3.6e-05,inconclusive
+breast_exome,PD11398a,0.0,0.033433,inconclusive
+breast_exome,PD18149a,0.0,3.6e-05,inconclusive
+breast_exome,PD18258a,0.0,0.000107,inconclusive
+breast_exome,PD4069a,0.0,3.6e-05,inconclusive
+breast_exome,PD4607a,0.0,3.6e-05,inconclusive
+breast_exome,PD7204a,0.0,0.011664,inconclusive
+breast_exome,PD7322a,0.0,0.62865,inconclusive
+breast_exome,PD9572a,0.0,0.62865,inconclusive
+breast_exome,PD9755a,0.0,3.6e-05,inconclusive
+breast_exome,PD11352a,0.0,0.011664,inconclusive
+breast_exome,PD11384a,0.0,0.62865,inconclusive
+breast_exome,PD11402a,0.0,3.6e-05,inconclusive
+breast_exome,PD13310a,0.0,0.832268,HRD
+breast_exome,PD13761a,0.0,0.000107,inconclusive
+breast_exome,PD13762a,0.0,3.6e-05,inconclusive
+breast_exome,PD18100a,0.0,0.011664,inconclusive
+breast_exome,PD18775a,0.0,3.6e-05,inconclusive
+breast_exome,PD7209a,0.0,0.011664,inconclusive
+breast_exome,PD9067a,0.0,3.6e-05,inconclusive
+breast_exome,PD9591a,0.0,3.6e-05,inconclusive
+breast_exome,PD9761a,0.0,3.6e-05,inconclusive
+breast_exome,PD13760a,0.0,0.011664,inconclusive
+breast_exome,PD14441a,0.0,4e-05,inconclusive
+breast_exome,PD11753a,0.0,0.027669,inconclusive
+breast_exome,PD13763a,0.0,0.011664,inconclusive
+breast_exome,PD3851a,0.0,0.011664,inconclusive
+breast_exome,PD11744a,0.0,0.62865,inconclusive
+breast_exome,PD4985a,0.0,3.6e-05,inconclusive
+breast_exome,PD13756a,0.0,3.6e-05,inconclusive
+breast_exome,PD13420a,0.0,0.069432,inconclusive
+breast_exome,PD7210a,0.0,0.179448,inconclusive
+breast_exome,PD8618a,0.0,3.6e-05,inconclusive
+breast_exome,PD4986a,0.0,0.000107,inconclusive
+breast_exome,PD9581a,0.0,0.000107,inconclusive
+breast_exome,PD11819a,0.0,0.999712,HRD
+breast_exome,PD9606a,0.0,3.6e-05,inconclusive
+breast_exome,PD18269a,0.0,3.6e-05,inconclusive
+breast_exome,PD8622a,0.0,3.6e-05,inconclusive
+breast_exome,PD5936a,0.0,3.6e-05,inconclusive
+breast_exome,PD8623a,0.0,3.6e-05,inconclusive
+breast_exome,PD18748a,0.0,0.999712,HRD
+breast_exome,PD18754a,0.0,0.62865,inconclusive
+breast_exome,PD11357a,0.0,0.069432,inconclusive
+breast_exome,PD11399a,0.0,0.62865,inconclusive
+breast_exome,PD11767a,0.0,0.033433,inconclusive
+breast_exome,PD4264a,0.0,3.6e-05,inconclusive
+breast_exome,PD11375a,0.0,0.965076,HRD
+breast_exome,PD13631a,0.0,0.000107,inconclusive
+breast_exome,PD14459a,0.0,0.011664,inconclusive
+breast_exome,PD24204a,0.0,3.6e-05,inconclusive
+breast_exome,PD8828a,0.0,3.6e-05,inconclusive
+breast_exome,PD11338a,0.0,0.011664,inconclusive
+breast_exome,PD11361a,0.0,3.6e-05,inconclusive
+breast_exome,PD11394a,0.0,3.6e-05,inconclusive
+breast_exome,PD11756a,0.0,3.6e-05,inconclusive
+breast_exome,PD13758a,0.0,3.6e-05,inconclusive
+breast_exome,PD14439a,0.0,0.999712,HRD
+breast_exome,PD18116a,0.0,0.011664,inconclusive
+breast_exome,PD18756a,0.0,0.62865,inconclusive
+breast_exome,PD18776a,0.0,0.011664,inconclusive
+breast_exome,PD4076a,0.0,0.011664,inconclusive
+breast_exome,PD4965a,0.0,3.6e-05,inconclusive
+breast_exome,PD13306a,0.0,3.6e-05,inconclusive
+breast_exome,PD13419a,0.0,0.000107,inconclusive
+breast_exome,PD13629a,0.0,0.011664,inconclusive
+breast_exome,PD13755a,0.0,3.6e-05,inconclusive
+breast_exome,PD13768a,0.0,0.62865,inconclusive
+breast_exome,PD14432a,0.0,3.6e-05,inconclusive
+breast_exome,PD14456a,0.0,0.011664,inconclusive
+breast_exome,PD14468a,0.0,0.000107,inconclusive
+breast_exome,PD17991a,0.0,0.011664,inconclusive
+breast_exome,PD18749a,0.0,0.62865,inconclusive
+breast_exome,PD23570a,0.0,3.6e-05,inconclusive
+breast_exome,PD24193a,0.0,0.000594,inconclusive
+breast_exome,PD24225a,0.0,0.011664,inconclusive
+breast_exome,PD24307a,0.0,0.069432,inconclusive
+breast_exome,PD4072a,0.0,3.6e-05,inconclusive
+breast_exome,PD4194a,0.0,0.999712,HRD
+breast_exome,PD4266a,0.0,0.62865,inconclusive
+breast_exome,PD4967a,0.0,3.6e-05,inconclusive
+breast_exome,PD6016a2,0.0,3.6e-05,inconclusive
+breast_exome,PD6045a,0.0,0.011664,inconclusive
+breast_exome,PD7214a,0.0,3.6e-05,inconclusive
+breast_exome,PD8620a,0.0,0.011664,inconclusive
+breast_exome,PD9001a,0.0,0.002162,inconclusive
+breast_exome,PD9597a,0.0,0.011664,inconclusive
+breast_exome,PD9842a,0.0,0.999712,HRD
+breast_exome,PD11358a,0.0,0.62865,inconclusive
+breast_exome,PD11359a,0.0,0.013307,inconclusive
+breast_exome,PD11383a,0.0,3.6e-05,inconclusive
+breast_exome,PD13304a,0.0,3.6e-05,inconclusive
+breast_exome,PD13416a,0.0,3.6e-05,inconclusive
+breast_exome,PD13426a,0.0,0.011664,inconclusive
+breast_exome,PD13427a,0.0,0.000107,inconclusive
+breast_exome,PD13618a,0.0,0.999712,HRD
+breast_exome,PD13619a,0.0,0.069432,inconclusive
+breast_exome,PD14433a,0.0,0.62865,inconclusive
+breast_exome,PD14450a,0.0,3.6e-05,inconclusive
+breast_exome,PD14458a,0.0,0.832268,HRD
+breast_exome,PD14462a,0.0,3.6e-05,inconclusive
+breast_exome,PD18768a,0.0,0.62865,inconclusive
+breast_exome,PD18771a,0.0,3.6e-05,inconclusive
+breast_exome,PD22036a,0.0,0.033433,inconclusive
+breast_exome,PD4267a,0.0,3.6e-05,inconclusive
+breast_exome,PD4969a,0.0,0.000107,inconclusive
+breast_exome,PD4972a,0.0,0.000107,inconclusive
+breast_exome,PD4981a,0.0,0.011664,inconclusive
+breast_exome,PD4982a,0.0,3.6e-05,inconclusive
+breast_exome,PD4983a,0.0,0.000107,inconclusive
+breast_exome,PD6041a,0.0,0.011664,inconclusive
+breast_exome,PD6711a2,0.0,0.62865,inconclusive
+breast_exome,PD7207a,0.0,3.6e-05,inconclusive
+breast_exome,PD7218a,0.0,3.6e-05,inconclusive
+breast_exome,PD9570a,0.0,0.62865,inconclusive
+breast_exome,PD9578a,0.0,0.999712,HRD
+breast_exome,PD9843a,0.0,0.033433,inconclusive
+breast_exome,PD9844a,0.0,0.033433,inconclusive
+breast_exome,PD9845a,0.0,3.6e-05,inconclusive
+ovarian_wgs,AOCS-034,1.0,0.999992,HRD
+ovarian_wgs,AOCS-058,1.0,0.999974,HRD
+ovarian_wgs,AOCS-065,1.0,0.999975,HRD
+ovarian_wgs,AOCS-088,1.0,0.999971,HRD
+ovarian_wgs,AOCS-095,1.0,0.999986,HRD
+ovarian_wgs,AOCS-105,1.0,0.999937,HRD
+ovarian_wgs,AOCS-108,1.0,0.999961,HRD
+ovarian_wgs,AOCS-114,1.0,0.999993,HRD
+ovarian_wgs,AOCS-134,1.0,0.999957,HRD
+ovarian_wgs,AOCS-138,1.0,0.999975,HRD
+ovarian_wgs,AOCS-139,1.0,0.999987,HRD
+ovarian_wgs,AOCS-150,1.0,0.999981,HRD
+ovarian_wgs,AOCS-120,1.0,0.999999,HRD
+ovarian_wgs,AOCS-167,1.0,0.999909,HRD
+ovarian_wgs,AOCS-064,1.0,0.999989,HRD
+ovarian_wgs,AOCS-094,1.0,0.999993,HRD
+ovarian_wgs,AOCS-091,1.0,0.999994,HRD
+ovarian_wgs,AOCS-093,1.0,0.999994,HRD
+ovarian_wgs,AOCS-158,1.0,0.999992,HRD
+ovarian_wgs,AOCS-128,1.0,0.999984,HRD
+ovarian_wgs,AOCS-107,1.0,0.999962,HRD
+ovarian_wgs,AOCS-164,1.0,0.999973,HRD
+ovarian_wgs,AOCS-057,1.0,0.999979,HRD
+ovarian_wgs,AOCS-001,1.0,0.999918,HRD
+ovarian_wgs,AOCS-079,1.0,0.995318,HRD
+ovarian_wgs,AOCS-086,1.0,0.999904,HRD
+ovarian_wgs,AOCS-092,1.0,0.868105,HRD
+ovarian_wgs,AOCS-171,1.0,0.999806,HRD
+ovarian_wgs,AOCS-063,1.0,0.999791,HRD
+ovarian_wgs,AOCS-155,1.0,0.999962,HRD
+ovarian_wgs,AOCS-115,0.0,0.495431,not HRD
+ovarian_wgs,AOCS-117,0.0,0.766409,HRD
+ovarian_wgs,AOCS-142,0.0,0.998687,HRD
+ovarian_wgs,AOCS-170,0.0,0.101229,not HRD
+ovarian_wgs,AOCS-004,0.0,0.93232,HRD
+ovarian_wgs,AOCS-005,0.0,0.001652,not HRD
+ovarian_wgs,AOCS-055,0.0,0.249573,not HRD
+ovarian_wgs,AOCS-056,0.0,0.444812,not HRD
+ovarian_wgs,AOCS-059,0.0,0.532521,not HRD
+ovarian_wgs,AOCS-060,0.0,0.385468,not HRD
+ovarian_wgs,AOCS-061,0.0,0.007239,not HRD
+ovarian_wgs,AOCS-075,0.0,0.980118,HRD
+ovarian_wgs,AOCS-076,0.0,0.781218,HRD
+ovarian_wgs,AOCS-077,0.0,0.330323,not HRD
+ovarian_wgs,AOCS-078,0.0,0.743734,HRD
+ovarian_wgs,AOCS-080,0.0,0.635618,not HRD
+ovarian_wgs,AOCS-081,0.0,0.391132,not HRD
+ovarian_wgs,AOCS-083,0.0,0.962459,HRD
+ovarian_wgs,AOCS-084,0.0,0.128903,not HRD
+ovarian_wgs,AOCS-085,0.0,0.00178,not HRD
+ovarian_wgs,AOCS-090,0.0,0.670775,not HRD
+ovarian_wgs,AOCS-096,0.0,0.000619,not HRD
+ovarian_wgs,AOCS-097,0.0,0.004011,not HRD
+ovarian_wgs,AOCS-104,0.0,0.99955,HRD
+ovarian_wgs,AOCS-106,0.0,0.999766,HRD
+ovarian_wgs,AOCS-109,0.0,0.440385,not HRD
+ovarian_wgs,AOCS-111,0.0,0.009346,not HRD
+ovarian_wgs,AOCS-112,0.0,0.898399,HRD
+ovarian_wgs,AOCS-113,0.0,0.06957,not HRD
+ovarian_wgs,AOCS-116,0.0,0.939492,HRD
+ovarian_wgs,AOCS-119,0.0,0.999961,HRD
+ovarian_wgs,AOCS-153,0.0,0.999927,HRD
+ovarian_wgs,AOCS-157,0.0,0.06773,not HRD
+ovarian_wgs,AOCS-159,0.0,0.854524,HRD
+ovarian_wgs,AOCS-160,0.0,0.879584,HRD
+ovarian_wgs,AOCS-161,0.0,0.356892,not HRD
+ovarian_wgs,AOCS-162,0.0,0.669925,not HRD
+ovarian_wgs,AOCS-163,0.0,0.254764,not HRD
+ovarian_wgs,AOCS-165,0.0,0.044101,not HRD
+ovarian_wgs,AOCS-166,0.0,2.6e-05,not HRD
+ovarian_wgs,AOCS-168,0.0,0.963768,HRD
+ovarian_wgs,AOCS-169,0.0,0.187192,not HRD
+ovarian_wgs,AOCS-141,0.0,0.10216,not HRD
+pancreatic_wgs,ICGC_0061,1.0,0.999397,HRD
+pancreatic_wgs,ICGC_0321,1.0,0.984902,HRD
+pancreatic_wgs,ICGC_0053,,0.001688,not HRD
+pancreatic_wgs,ICGC_0192,1.0,0.998879,HRD
+pancreatic_wgs,ICGC_0054,,0.996442,HRD
+pancreatic_wgs,ICGC_0006,1.0,0.972488,HRD
+pancreatic_wgs,ICGC_0033,,0.01345,not HRD
+pancreatic_wgs,ICGC_0149,1.0,0.999741,HRD
+pancreatic_wgs,ICGC_0354,,0.004189,not HRD
+pancreatic_wgs,ICGC_0007,0.0,0.000966,not HRD
+pancreatic_wgs,ICGC_0009,0.0,0.000608,not HRD
+pancreatic_wgs,ICGC_0025,0.0,0.548578,not HRD
+pancreatic_wgs,ICGC_0026,0.0,0.003138,not HRD
+pancreatic_wgs,ICGC_0031,0.0,0.000355,not HRD
+pancreatic_wgs,ICGC_0037,0.0,0.000308,not HRD
+pancreatic_wgs,ICGC_0051,0.0,0.005923,not HRD
+pancreatic_wgs,ICGC_0052,0.0,0.003243,not HRD
+pancreatic_wgs,ICGC_0055,0.0,9.5e-05,not HRD
+pancreatic_wgs,ICGC_0059,0.0,0.00089,not HRD
+pancreatic_wgs,ICGC_0063,0.0,0.03567,not HRD
+pancreatic_wgs,ICGC_0066,0.0,0.078862,not HRD
+pancreatic_wgs,ICGC_0069,0.0,0.002444,not HRD
+pancreatic_wgs,ICGC_0075,0.0,0.088882,not HRD
+pancreatic_wgs,ICGC_0087,0.0,0.000328,not HRD
+pancreatic_wgs,ICGC_0088,0.0,0.10852,not HRD
+pancreatic_wgs,ICGC_0103,0.0,0.000735,not HRD
+pancreatic_wgs,ICGC_0105,0.0,0.013861,not HRD
+pancreatic_wgs,ICGC_0109,0.0,0.02179,not HRD
+pancreatic_wgs,ICGC_0114,0.0,0.008577,not HRD
+pancreatic_wgs,ICGC_0115,0.0,0.003133,not HRD
+pancreatic_wgs,ICGC_0134,0.0,0.424942,not HRD
+pancreatic_wgs,ICGC_0135,0.0,0.104173,not HRD
+pancreatic_wgs,ICGC_0139,0.0,0.147775,not HRD
+pancreatic_wgs,ICGC_0140,0.0,0.825286,HRD
+pancreatic_wgs,ICGC_0141,0.0,0.032947,not HRD
+pancreatic_wgs,ICGC_0143,0.0,0.000743,not HRD
+pancreatic_wgs,ICGC_0144,0.0,0.916688,HRD
+pancreatic_wgs,ICGC_0146,0.0,0.085924,not HRD
+pancreatic_wgs,ICGC_0153,0.0,0.001003,not HRD
+pancreatic_wgs,ICGC_0169,0.0,0.012644,not HRD
+pancreatic_wgs,ICGC_0185,0.0,0.000572,not HRD
+pancreatic_wgs,ICGC_0188,0.0,0.677475,not HRD
+pancreatic_wgs,ICGC_0199,0.0,0.001783,not HRD
+pancreatic_wgs,ICGC_0201,0.0,0.250026,not HRD
+pancreatic_wgs,ICGC_0205,0.0,0.000829,not HRD
+pancreatic_wgs,ICGC_0206,0.0,0.058658,not HRD
+pancreatic_wgs,ICGC_0207,0.0,4.1e-05,not HRD
+pancreatic_wgs,ICGC_0212,0.0,0.0153,not HRD
+pancreatic_wgs,ICGC_0214,0.0,0.019359,not HRD
+pancreatic_wgs,ICGC_0215,0.0,0.024194,not HRD
+pancreatic_wgs,ICGC_0223,0.0,0.003415,not HRD
+pancreatic_wgs,ICGC_0235,0.0,0.000856,not HRD
+pancreatic_wgs,ICGC_0295,0.0,7e-05,not HRD
+pancreatic_wgs,ICGC_0296,0.0,0.001934,not HRD
+pancreatic_wgs,ICGC_0300,0.0,0.000497,not HRD
+pancreatic_wgs,ICGC_0303,0.0,0.996384,HRD
+pancreatic_wgs,ICGC_0304,0.0,6.6e-05,not HRD
+pancreatic_wgs,ICGC_0309,0.0,0.001052,not HRD
+pancreatic_wgs,ICGC_0312,0.0,0.000413,not HRD
+pancreatic_wgs,ICGC_0315,0.0,0.002146,not HRD
+pancreatic_wgs,ICGC_0326,0.0,0.004545,not HRD
+pancreatic_wgs,ICGC_0338,0.0,0.18782,not HRD
+pancreatic_wgs,ICGC_0420,0.0,0.002894,not HRD
+pancreatic_wgs,ICGC_0020,0.0,0.000247,not HRD
+pancreatic_wgs,ICGC_0048,0.0,0.003224,not HRD
+pancreatic_wgs,ICGC_0099,0.0,0.002895,not HRD
+pancreatic_wgs,ICGC_0108,0.0,0.051538,not HRD
+pancreatic_wgs,ICGC_0124,0.0,0.040061,not HRD
+pancreatic_wgs,ICGC_0150,0.0,0.001376,not HRD
+pancreatic_wgs,ICGC_0217,0.0,0.000621,not HRD
+pancreatic_wgs,ICGC_0224,0.0,0.002305,not HRD
+pancreatic_wgs,ICGC_0227,0.0,0.725196,HRD
+pancreatic_wgs,ICGC_0230,0.0,0.047143,not HRD
+pancreatic_wgs,ICGC_0301,0.0,0.007971,not HRD
+pancreatic_wgs,ICGC_0313,0.0,0.000857,not HRD
+pancreatic_wgs,ICGC_0365,0.0,0.60384,not HRD
+pancreatic_wgs,ICGC_0391,0.0,0.128276,not HRD
+pancreatic_wgs,ICGC_0392,0.0,0.000564,not HRD
+pancreatic_wgs,ICGC_0393,0.0,0.006018,not HRD
+pancreatic_wgs,ICGC_0395,0.0,0.000691,not HRD
+pancreatic_wgs,ICGC_0406,0.0,0.011166,not HRD
+pancreatic_wgs,ICGC_0412,0.0,0.000191,not HRD
+pancreatic_wgs,ICGC_0415,0.0,0.000685,not HRD
+pancreatic_wgs,ICGC_0417,0.0,0.001748,not HRD
+pancreatic_wgs,ICGC_0419,0.0,0.154105,not HRD
+pancreatic_wgs,ICGC_0486,0.0,0.000945,not HRD
+pancreatic_wgs,ICGC_0502,0.0,0.000274,not HRD
+pancreatic_wgs,ICGC_0503,0.0,0.001028,not HRD
+pancreatic_wgs,ICGC_0507,0.0,0.001002,not HRD
+pancreatic_wgs,ICGC_0518,0.0,0.781888,HRD
+pancreatic_wgs,ICGC_0521,0.0,0.000457,not HRD
+pancreatic_wgs,ICGC_0522,0.0,0.052202,not HRD
+pancreatic_wgs,ICGC_0526,0.0,0.089416,not HRD
+pancreatic_wgs,ICGC_0535,0.0,0.001077,not HRD
+pancreatic_wgs,ICGC_0536,0.0,0.212046,not HRD
+pancreatic_wgs,ICGC_0543,0.0,0.100424,not HRD

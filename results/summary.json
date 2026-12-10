@@ -1,0 +1,344 @@
+{
+  "labels": "1 = BRCA1/2 biallelic loss; 0 = no BRCA1/2 finding; one-copy-only tumors left out",
+  "reproduction": {
+    "breast_wgs": {
+      "samples": 560,
+      "max_abs_diff": 3.0001134432300347e-07,
+      "within_1e-5": 560
+    },
+    "ovarian_wgs": {
+      "samples": 73,
+      "max_abs_diff": 1.4611155968458078e-07,
+      "within_1e-5": 73
+    },
+    "pancreatic_wgs": {
+      "samples": 96,
+      "max_abs_diff": 8.209136026504638e-08,
+      "within_1e-5": 96
+    },
+    "breast_10x_cohort": {
+      "samples": 560,
+      "max_abs_diff": 2.252070537833717e-07,
+      "within_1e-5": 560
+    },
+    "breast_exome_cohort": {
+      "samples": 560,
+      "max_abs_diff": 0.04576404228729314,
+      "within_1e-5": 19
+    }
+  },
+  "performance": {
+    "breast_wgs": {
+      "auc": 0.946,
+      "ci95": [
+        0.927,
+        0.963
+      ],
+      "brca_null": 77,
+      "no_brca": 469,
+      "caught_at_0.7": 76,
+      "false_alarms_at_0.7": 47
+    },
+    "breast_10x_one_at_a_time": {
+      "auc": 0.945,
+      "ci95": [
+        0.926,
+        0.962
+      ],
+      "brca_null": 77,
+      "no_brca": 469,
+      "caught_at_0.7": 69,
+      "false_alarms_at_0.7": 42
+    },
+    "breast_10x_cohort_restandardized": {
+      "auc": 0.946,
+      "ci95": [
+        0.926,
+        0.962
+      ],
+      "brca_null": 77,
+      "no_brca": 469,
+      "caught_at_0.7": 66,
+      "false_alarms_at_0.7": 43
+    },
+    "breast_exome_one_at_a_time": {
+      "auc": 0.712,
+      "ci95": [
+        0.644,
+        0.777
+      ],
+      "brca_null": 77,
+      "no_brca": 469,
+      "caught_at_0.7": 40,
+      "false_alarms_at_0.7": 66
+    },
+    "breast_exome_cohort_restandardized": {
+      "auc": 0.795,
+      "ci95": [
+        0.728,
+        0.858
+      ],
+      "brca_null": 77,
+      "no_brca": 469,
+      "caught_at_0.7": 36,
+      "false_alarms_at_0.7": 26
+    },
+    "breast_exome_published_exome_model": {
+      "auc": 0.901,
+      "ci95": [
+        0.87,
+        0.929
+      ],
+      "brca_null": 77,
+      "no_brca": 469,
+      "caught_at_0.7": 56,
+      "false_alarms_at_0.7": 40
+    },
+    "ovarian_wgs": {
+      "auc": 0.978,
+      "ci95": [
+        0.945,
+        0.998
+      ],
+      "brca_null": 30,
+      "no_brca": 43,
+      "caught_at_0.7": 30,
+      "false_alarms_at_0.7": 16
+    },
+    "pancreatic_wgs": {
+      "auc": 0.995,
+      "ci95": [
+        0.979,
+        1.0
+      ],
+      "brca_null": 5,
+      "no_brca": 87,
+      "caught_at_0.7": 5,
+      "false_alarms_at_0.7": 5
+    }
+  },
+  "single_feature_auc": {
+    "breast_wgs": {
+      "del.mh.prop": {
+        "auc": 0.92,
+        "ci95": [
+          0.888,
+          0.948
+        ]
+      },
+      "e.3": {
+        "auc": 0.9,
+        "ci95": [
+          0.864,
+          0.932
+        ]
+      },
+      "SV3": {
+        "auc": 0.825,
+        "ci95": [
+          0.77,
+          0.877
+        ]
+      },
+      "SV5": {
+        "auc": 0.92,
+        "ci95": [
+          0.897,
+          0.941
+        ]
+      },
+      "hrd": {
+        "auc": 0.88,
+        "ci95": [
+          0.839,
+          0.914
+        ]
+      },
+      "e.8": {
+        "auc": 0.735,
+        "ci95": [
+          0.662,
+          0.804
+        ]
+      }
+    },
+    "breast_10x": {
+      "del.mh.prop": {
+        "auc": 0.947,
+        "ci95": [
+          0.927,
+          0.964
+        ]
+      },
+      "e.3": {
+        "auc": 0.871,
+        "ci95": [
+          0.824,
+          0.914
+        ]
+      },
+      "SV3": {
+        "auc": 0.739,
+        "ci95": [
+          0.681,
+          0.801
+        ]
+      },
+      "SV5": {
+        "auc": 0.816,
+        "ci95": [
+          0.758,
+          0.87
+        ]
+      },
+      "hrd": {
+        "auc": 0.725,
+        "ci95": [
+          0.652,
+          0.794
+        ]
+      },
+      "e.8": {
+        "auc": 0.657,
+        "ci95": [
+          0.588,
+          0.727
+        ]
+      }
+    },
+    "breast_exome": {
+      "del.mh.prop": {
+        "auc": 0.7,
+        "ci95": [
+          0.639,
+          0.759
+        ]
+      },
+      "e.3": {
+        "auc": 0.771,
+        "ci95": [
+          0.717,
+          0.825
+        ]
+      },
+      "SV3": null,
+      "SV5": null,
+      "hrd": null,
+      "e.8": {
+        "auc": 0.526,
+        "ci95": [
+          0.501,
+          0.555
+        ]
+      }
+    }
+  },
+  "feature_medians_brca_null": {
+    "del.mh.prop": {
+      "wgs_median": 0.423,
+      "10x_median": 0.547
+    },
+    "e.3": {
+      "wgs_median": 3435.0,
+      "10x_median": 1545.0
+    },
+    "SV3": {
+      "wgs_median": 67.0,
+      "10x_median": 7.0
+    },
+    "SV5": {
+      "wgs_median": 55.0,
+      "10x_median": 12.0
+    },
+    "hrd": {
+      "wgs_median": 21.0,
+      "10x_median": 18.0
+    },
+    "e.8": {
+      "wgs_median": 1420.0,
+      "10x_median": 282.0
+    },
+    "substitutions_total": {
+      "wgs_median": 8170.0,
+      "10x_median": 2495.0,
+      "exome_median": 90.0
+    },
+    "exome_brca_null_with_zero_signature3": 29
+  },
+  "tool_calls": {
+    "breast_wgs": {
+      "data_type": "wgs",
+      "calls": {
+        "brca_null": {
+          "HRD": 76,
+          "not HRD": 1
+        },
+        "no_brca": {
+          "not HRD": 418,
+          "HRD": 47,
+          "inconclusive": 4
+        }
+      },
+      "brca_null_plain_score_says_not_hrd": 1,
+      "brca_null_tool_says_not_hrd": 1
+    },
+    "breast_10x": {
+      "data_type": "wgs_low_coverage",
+      "calls": {
+        "brca_null": {
+          "HRD": 69,
+          "inconclusive": 8
+        },
+        "no_brca": {
+          "inconclusive": 427,
+          "HRD": 42
+        }
+      },
+      "brca_null_plain_score_says_not_hrd": 8,
+      "brca_null_tool_says_not_hrd": 0
+    },
+    "breast_exome": {
+      "data_type": "exome",
+      "calls": {
+        "brca_null": {
+          "HRD": 40,
+          "inconclusive": 37
+        },
+        "no_brca": {
+          "inconclusive": 403,
+          "HRD": 66
+        }
+      },
+      "brca_null_plain_score_says_not_hrd": 37,
+      "brca_null_tool_says_not_hrd": 0
+    },
+    "ovarian_wgs": {
+      "data_type": "wgs",
+      "calls": {
+        "brca_null": {
+          "HRD": 30
+        },
+        "no_brca": {
+          "not HRD": 27,
+          "HRD": 16
+        }
+      },
+      "brca_null_plain_score_says_not_hrd": 0,
+      "brca_null_tool_says_not_hrd": 0
+    },
+    "pancreatic_wgs": {
+      "data_type": "wgs",
+      "calls": {
+        "brca_null": {
+          "HRD": 5
+        },
+        "no_brca": {
+          "not HRD": 82,
+          "HRD": 5
+        }
+      },
+      "brca_null_plain_score_says_not_hrd": 0,
+      "brca_null_tool_says_not_hrd": 0
+    }
+  }
+}

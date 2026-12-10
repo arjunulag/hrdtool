@@ -1,0 +1,27 @@
+{
+  "MOESM9.xlsx": {
+    "what": "Supp. Table 1: 560 breast WGS, features and BRCA1/2 status",
+    "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fnm.4292/MediaObjects/41591_2017_BFnm4292_MOESM9_ESM.xlsx",
+    "sha256": "cfb6ad6cfccda7ef1c90778b73c6fe02609b6493022c777cf15892e09626688e"
+  },
+  "MOESM11.xlsx": {
+    "what": "Supp. Table 3: final HRDetect weights and published scores",
+    "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fnm.4292/MediaObjects/41591_2017_BFnm4292_MOESM11_ESM.xlsx",
+    "sha256": "c1a2c5deaa23263670b43cffc89a95ae49e3f74f088d2e308d7fcba7bd19c6af"
+  },
+  "MOESM14.xlsx": {
+    "what": "Supp. Table 6: same 560 genomes down-sampled to 10x",
+    "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fnm.4292/MediaObjects/41591_2017_BFnm4292_MOESM14_ESM.xlsx",
+    "sha256": "0ba45fde849df406131ba3e66a6a914eeccb9d2281d5587fcf3a4a9c3c9c6d54"
+  },
+  "MOESM15.xlsx": {
+    "what": "Supp. Table 7: same 560 tumors, exome-only features",
+    "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fnm.4292/MediaObjects/41591_2017_BFnm4292_MOESM15_ESM.xlsx",
+    "sha256": "eae2a51b96ba9c6dc3b5dc0d934333f967524051f501f3997f6f9ed821ac4de8"
+  },
+  "MOESM16.xlsx": {
+    "what": "Supp. Table 8: ovarian and pancreatic WGS",
+    "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fnm.4292/MediaObjects/41591_2017_BFnm4292_MOESM16_ESM.xlsx",
+    "sha256": "90b724bd38c9560c5720790f6661b4098c76ee618f6e61c34ac546872f5f5a10"
+  }
+}
